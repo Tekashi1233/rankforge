@@ -44,7 +44,7 @@ See every tool →
 
 Plain-English SEO and GEO articles.
 
-How to Write Alt Text Short descriptions that tell screen readers and Google what your images show What Are UTM Parameters? Tagged links that show which post, ad or email sent each visitor Where Base64 Shows Up What it does, where it hides, and the one thing it never does When URLs Need Encoding When a URL needs percent-encoding, when it doesn't, and how to fix it
+Why WhatsApp Shows the Wrong Preview WhatsApp caches previews hard and has no debugger: why it sticks, and how to force a fresh one How to Write Alt Text Short descriptions that tell screen readers and Google what your images show What Are UTM Parameters? Tagged links that show which post, ad or email sent each visitor Where Base64 Shows Up What it does, where it hides, and the one thing it never does
 
 All guides →
 
@@ -66,9 +66,9 @@ Good SEO tools should not be locked behind expensive subscriptions. We build sim
 
 ## What we offer
 
-RankForge has 22 free tools, in four groups:
+RankForge has 23 free tools, in four groups:
 
-- Technical SEO: Meta Tag Generator , XML Sitemap Generator , Robots.txt Generator , Schema Markup Generator , Heading Structure Checker , Hreflang Generator , Slug Generator and Canonical URL Generator .
+- Technical SEO: Meta Tag Generator , XML Sitemap Generator , Robots.txt Generator , Schema Markup Generator , Heading Structure Checker , Hreflang Generator , Slug Generator and Canonical URL Generator , plus Open Graph Preview Checker .
 
 - Content and readability: Word Counter , Keyword Density Checker , Readability Score Checker , Headline Analyzer , Text Case Converter , Lorem Ipsum Generator and Alt Text Checker .
 
@@ -76,7 +76,7 @@ RankForge has 22 free tools, in four groups:
 
 - Everyday utilities: Password Generator , URL Encoder / Decoder , Base64 Encoder / Decoder and UTM Campaign Builder .
 
-Alongside the tools, the blog publishes plain-English guides on SEO basics, keyword research, on-page and technical SEO, and GEO: how answer engines read pages, schema markup, sitemaps, headings, readability, headlines, meta descriptions, passwords, canonical URLs, Base64, URL encoding, UTM parameters, alt text and more.
+Alongside the tools, the blog publishes plain-English guides on SEO basics, keyword research, on-page and technical SEO, and GEO: how answer engines read pages, schema markup, sitemaps, headings, readability, headlines, meta descriptions, passwords, canonical URLs, Base64, URL encoding, UTM parameters, alt text, WhatsApp previews and more.
 
 ## How RankForge grows
 
@@ -116,7 +116,7 @@ Browse free RankForge browser tools for SEO, including hreflang tags, schema mar
 
 Everything runs in your browser. No signup, no data sent to a server.
 
-GEO Score Checker 0–100 AI-search readiness score based on structure, stats and quotability Schema Markup Generator JSON-LD for Article, FAQ, Organization, Product and LocalBusiness XML Sitemap Generator Paste URLs and download a valid sitemap.xml for Google and Bing Meta Tag Generator Title, description and Open Graph tags with live Google preview Word & Character Counter Words, characters, sentences and estimated reading time Slug Generator Clean, SEO-friendly URL slugs from any title Robots.txt Generator Build crawl rules and download a ready robots.txt llms.txt Generator Create an llms.txt file with clear AI usage and citation rules Keyword Density Checker Most used words and phrases with density percentages Readability Score Checker Flesch Reading Ease score and approximate grade level Text Case Converter Upper, lower, title or sentence case in one click Password Generator Strong random passwords generated entirely in the browser Lorem Ipsum Generator Placeholder text by words, sentences or paragraphs AI Readiness Checker Check how ready a page is for AI search answers Heading Structure Checker Analyse H1–H6 order and spot hierarchy problems Hreflang Tag Generator Generate and validate alternate language link tags Headline Analyzer Score a headline for length, word balance and power words Canonical URL Generator Clean self-referencing canonical tag: HTTPS, no tracking params URL Encoder / Decoder Encode or decode any URL or text, including Arabic and emoji Base64 Encoder / Decoder Encode text to Base64 or decode it back, with a URL-safe mode UTM Campaign Builder Tagged campaign URLs with presets for Google, Facebook, YouTube and email Alt Text Checker Check alt text against the 125-character guideline, or get a suggestion from a description
+GEO Score Checker 0–100 AI-search readiness score based on structure, stats and quotability Schema Markup Generator JSON-LD for Article, FAQ, Organization, Product and LocalBusiness XML Sitemap Generator Paste URLs and download a valid sitemap.xml for Google and Bing Meta Tag Generator Title, description and Open Graph tags with live Google preview Word & Character Counter Words, characters, sentences and estimated reading time Slug Generator Clean, SEO-friendly URL slugs from any title Robots.txt Generator Build crawl rules and download a ready robots.txt llms.txt Generator Create an llms.txt file with clear AI usage and citation rules Keyword Density Checker Most used words and phrases with density percentages Readability Score Checker Flesch Reading Ease score and approximate grade level Text Case Converter Upper, lower, title or sentence case in one click Password Generator Strong random passwords generated entirely in the browser Lorem Ipsum Generator Placeholder text by words, sentences or paragraphs AI Readiness Checker Check how ready a page is for AI search answers Heading Structure Checker Analyse H1–H6 order and spot hierarchy problems Hreflang Tag Generator Generate and validate alternate language link tags Headline Analyzer Score a headline for length, word balance and power words Canonical URL Generator Clean self-referencing canonical tag: HTTPS, no tracking params URL Encoder / Decoder Encode or decode any URL or text, including Arabic and emoji Base64 Encoder / Decoder Encode text to Base64 or decode it back, with a URL-safe mode UTM Campaign Builder Tagged campaign URLs with presets for Google, Facebook, YouTube and email Alt Text Checker Check alt text against the 125-character guideline, or get a suggestion from a description Open Graph Preview Checker See how a link looks on Facebook, X, LinkedIn and WhatsApp, with missing-tag warnings
 
 ---
 
@@ -130,7 +130,7 @@ Practical, plain-English guides on SEO, GEO, schema, sitemaps, readability, keyw
 
 Plain-English guides on SEO, GEO and the tools that support them.
 
-How to Write Alt Text That Helps SEO and Accessibility Short descriptions that tell screen readers and Google what your images show What Are UTM Parameters and How to Use Them Tagged links that show which post, ad or email sent each visitor Where Base64 Shows Up and What It Does Base64 hides in email, logins and data URLs: what it does and what it cannot do When URLs Need Encoding (and When They Don't) Spaces, Arabic text and & inside a value break links quietly: how to fix them What Is a Canonical URL and How to Set One How canonical tags stop duplicate-content problems and how to add one How to Write Headlines That Get Clicks What makes a headline clear and specific, and how to test yours How to Optimize Content for GEO Success in 2027 Practical steps to make your content ready for AI answer engines What Is GEO? Generative Engine Optimization Explained Beginner guide to GEO and how it differs from traditional SEO What Is Schema Markup and How to Add It Why schema matters for Google and AI systems, and how to add JSON-LD What Is an XML Sitemap and How to Create One Why sitemaps still matter and how to build and submit one What Is an llms.txt File and Should You Add One? How llms.txt differs from robots.txt and when it helps GEO How LLMs and Answer Engines Read Webpages Differences between traditional crawlers and modern AI systems Open Graph Protocol: Why Content Looks Broken on Social Fix missing og:title, description and image tags What Is SEO and How Does It Work in 2026? Crawl, index, rank — and a simple plan you can start this week On-Page SEO Checklist for Beginners Practical checklist you can work through page by page How to Do Keyword Research for Free Find useful keywords without paid tools What Is Keyword Density? Why there is no perfect percentage and how to place keywords naturally What Is a Readability Score? Flesch Reading Ease and why clear writing helps SEO and AI How Long Should a Meta Description Be? Recommended length and tips for better click-through rates How Many Words Should a Blog Post Be? Word count guidelines that actually help readers and search engines How to Write SEO-Friendly URL Slugs Clean, readable slugs that support rankings and sharing Title Case vs Sentence Case for Headlines Which style to use and when What Is a Robots.txt File? Rules, common examples and mistakes to avoid What Is Lorem Ipsum? When placeholder text helps and when it hurts How to Create a Strong Password Practical tips for passwords that stay hard to guess What Is Heading Structure and How to Check It Why H1–H6 order matters for readers, SEO and AI systems
+Why WhatsApp Shows the Wrong Preview WhatsApp caches previews hard and has no debugger: why it sticks, and how to force a fresh one How to Write Alt Text That Helps SEO and Accessibility Short descriptions that tell screen readers and Google what your images show What Are UTM Parameters and How to Use Them Tagged links that show which post, ad or email sent each visitor Where Base64 Shows Up and What It Does Base64 hides in email, logins and data URLs: what it does and what it cannot do When URLs Need Encoding (and When They Don't) Spaces, Arabic text and & inside a value break links quietly: how to fix them What Is a Canonical URL and How to Set One How canonical tags stop duplicate-content problems and how to add one How to Write Headlines That Get Clicks What makes a headline clear and specific, and how to test yours How to Optimize Content for GEO Success in 2027 Practical steps to make your content ready for AI answer engines What Is GEO? Generative Engine Optimization Explained Beginner guide to GEO and how it differs from traditional SEO What Is Schema Markup and How to Add It Why schema matters for Google and AI systems, and how to add JSON-LD What Is an XML Sitemap and How to Create One Why sitemaps still matter and how to build and submit one What Is an llms.txt File and Should You Add One? How llms.txt differs from robots.txt and when it helps GEO How LLMs and Answer Engines Read Webpages Differences between traditional crawlers and modern AI systems Open Graph Protocol: Why Content Looks Broken on Social Fix missing og:title, description and image tags What Is SEO and How Does It Work in 2026? Crawl, index, rank — and a simple plan you can start this week On-Page SEO Checklist for Beginners Practical checklist you can work through page by page How to Do Keyword Research for Free Find useful keywords without paid tools What Is Keyword Density? Why there is no perfect percentage and how to place keywords naturally What Is a Readability Score? Flesch Reading Ease and why clear writing helps SEO and AI How Long Should a Meta Description Be? Recommended length and tips for better click-through rates How Many Words Should a Blog Post Be? Word count guidelines that actually help readers and search engines How to Write SEO-Friendly URL Slugs Clean, readable slugs that support rankings and sharing Title Case vs Sentence Case for Headlines Which style to use and when What Is a Robots.txt File? Rules, common examples and mistakes to avoid What Is Lorem Ipsum? When placeholder text helps and when it hurts How to Create a Strong Password Practical tips for passwords that stay hard to guess What Is Heading Structure and How to Check It Why H1–H6 order matters for readers, SEO and AI systems
 
 ---
 
@@ -1624,6 +1624,99 @@ How Long Should a Meta Description Be?
 ## More free tools
 
 Word & Character Counter · Slug Generator · Robots.txt Generator · Keyword Density Checker · Text Case Converter · Password Generator · Lorem Ipsum Generator
+
+---
+
+## Open Graph Preview Checker - Free Tool | RankForge
+
+URL: https://rankforgetool.com/tools/open-graph-preview-checker
+
+Paste a URL or your Open Graph tags and see how the link looks on Facebook, X, LinkedIn and WhatsApp, with warnings for missing tags. Free, in your browser.
+
+# Open Graph Preview Checker
+
+Paste your page's Open Graph tags and see how the link looks on Facebook, X, LinkedIn and WhatsApp, with warnings for the tags that are missing or wrong.
+
+Paste a URL or your Open Graph tags
+
+Check previews Try a good example Try a broken example Clear
+
+Result
+
+```
+your-link-preview-check-here
+
+```
+
+Paste a URL or your meta tags above, then press "Check previews".
+
+Clean tags for this page
+
+```
+
+Copy tags
+
+## How to use this Open Graph preview checker
+
+Paste the meta tags from your page into the box and press "Check previews". The tool reads og:title, og:description, og:image, og:url, og:type and the twitter: tags, then draws four preview cards the way Facebook, X, LinkedIn and WhatsApp would show the link, and lists what is missing or wrong. If you paste a bare URL instead, the tool tries to fetch the page for you. Most sites block that kind of fetch from a browser, so if it fails, open your page, press Ctrl+U to view the source, copy the lines that start with <meta property="og: and paste those in. The previews are close copies of the real layouts, but each platform trims text a little differently, so treat them as a check, not a pixel-perfect proof.
+
+## Why it matters
+
+The preview is the first thing people see when your link is shared, and it decides the click. A link with no image, a title cut off mid-word or a description from three years ago looks unfinished, and people scroll past it. The painful part is that the preview is built from tags most writers never look at. You can fix the headline on the page and still share the old one, because the platform cached the preview the first time the link was shared. WhatsApp is the worst for this: it has no public debugger, and it holds on to the first preview it fetched. Checking the tags before you share is the only cheap way to catch the problem while it is still fixable.
+
+## What each platform shows
+
+Platform Preview style What to watch Facebook Large image on top, title and description below Image at least 1200 × 630, title under 90 characters X Large image card, title and description below twitter:card set to summary_large_image for the big card LinkedIn Large image on top, title and description below Image at least 1200 × 627, description under 200 characters WhatsApp Small square thumbnail on the left, title and description on the right Image at least 300 × 200, title short enough for two lines
+
+WhatsApp is the odd one out. The other three show your image large, so a wide 1200 × 630 picture works well. WhatsApp crops it down to a small square thumbnail beside the text, so a picture with the important detail in the middle survives and a picture with text near the edges does not. The title gets about two lines and the description about two lines, so long titles and long descriptions get cut off where it matters most.
+
+## Common mistakes to avoid
+
+- Using a relative image path, such as /images/post.jpg, instead of a full https:// URL. Crawlers fetch the image from the tag alone, so a relative path gives them nothing to fetch.
+
+- Leaving og:image out entirely. The platform then picks an image at random, often a logo or a tiny icon, or shows no image at all.
+
+- Sharing the link before the tags are right. The first share sets the cached preview, and fixing the tags afterwards does not fix the preview people already saw.
+
+- Using an image smaller than 300 × 200. WhatsApp may drop it, and the other platforms will show it blurry or not at all.
+
+- Forgetting to update the tags when the page changes. A new title on the page with old tags in the head means the preview still shows the old title.
+
+- Putting the tags in with JavaScript. Some crawlers read only the raw HTML, so tags added by a script may never be seen.
+
+## Frequently asked questions
+
+What is an Open Graph preview?
+
+It is the card a platform shows when someone shares a link: a title, a short description and an image, all taken from the Open Graph meta tags in the page head. The main tags are og:title, og:description, og:image, og:url and og:type.
+
+Why can't the tool fetch my URL directly?
+
+Browsers block one site from reading another site's pages, a rule called CORS, and most sites do not allow it. That is why the tool asks you to paste the tags instead. Paste a URL and it will still try; when the fetch is blocked it tells you how to copy the tags from your page source.
+
+Which tags does WhatsApp use?
+
+WhatsApp reads the same Open Graph tags as Facebook: og:title, og:description and og:image, plus og:url. It has no public debugger of its own, and it caches the preview it fetched the first time, which is why a wrong preview can stick around.
+
+What image size should I use?
+
+Use 1200 × 630 pixels as the standard size. It works well on Facebook, X and LinkedIn, and WhatsApp accepts it too. WhatsApp needs at least 300 × 200, so anything smaller may be dropped. Keep the important detail near the centre, because WhatsApp crops the image into a small square.
+
+Why does WhatsApp show an old preview after I fix the tags?
+
+WhatsApp saved the preview the first time the link was shared and keeps showing that saved copy. Fixing the tags does not clear it on its own. Our guide on why WhatsApp shows the wrong preview walks through the ways to force a fresh one.
+
+Is it safe to paste my tags here?
+
+Yes. The tool runs entirely in your browser. Nothing you type is sent to a server, stored, or logged. The only request it makes is the optional fetch when you paste a bare URL, and that goes straight from your browser to the site you typed.
+
+## Read the guide
+
+Why WhatsApp Shows the Wrong Preview, and How to Force It to Update
+
+## More free tools
+
+Meta Tag Generator · Headline Analyzer · Canonical URL Generator
 
 ---
 
@@ -6078,3 +6171,109 @@ No, and this is the mistake to avoid. Encoding a password does not protect it. S
 - On-Page SEO Checklist for Beginners
 
 Next time a wall of mixed letters and equals signs shows up in a config file or an email header, do not scroll past it. Paste it into our Base64 Encoder / Decoder , flip to decode mode, and read what it says. It takes ten seconds, and once you have read a few of them, you will spot Base64 on sight.
+
+---
+
+## Why WhatsApp Shows the Wrong Preview | RankForge
+
+URL: https://rankforgetool.com/blog/why-whatsapp-shows-wrong-preview
+
+WhatsApp caches the first link preview it fetches and has no debugger of its own. Here is why the wrong preview sticks, and how to force a fresh one.
+
+← Blog · Published December 5, 2026
+
+# Why WhatsApp Shows the Wrong Preview, and How to Force It to Update
+
+You fix the headline on your post, swap the photo, and share the link in the family WhatsApp group. The preview that shows up still has the old headline and the old photo. You delete the message, share the link again, and the same stale preview comes back. WhatsApp saved the first preview it saw, and it is in no hurry to fetch a new one.
+
+Before you share a link again, run it through our Open Graph Preview Checker . Paste your page's meta tags and it draws the preview the way WhatsApp, Facebook, X and LinkedIn will show it, and flags the tags that are missing. The rest of this guide explains why WhatsApp is the stubborn one of the four, and what actually forces it to update.
+
+Quick answer: WhatsApp saves the link preview the first time anyone shares your URL, and it has no public debugger to clear it. Fix your og:title, og:description and og:image tags, then re-scrape the link in Facebook's Sharing Debugger, which often clears WhatsApp's copy too. If that fails, share the link with a fresh query string, such as ?v=2.
+
+## WhatsApp has no debugger, and it remembers everything
+
+Facebook gives you the Sharing Debugger. You paste a URL, press Scrape Again, and watch the preview rebuild from your current tags. LinkedIn has the Post Inspector, which does the same job. X has the Card Validator. WhatsApp has none of these. There is no page where you can type a link and ask WhatsApp to look at it again.
+
+What WhatsApp does have is a cache. The first time anyone shares your link, WhatsApp's crawler fetches the page, reads the tags in the head and saves the preview. Every share after that shows the saved copy. Meta does not say how long the saved copy lasts. In practice it can last days, and people report old previews hanging around for weeks. Meta does not publish an exact number, and anyone who quotes one is guessing.
+
+Caching on its own is normal. Fetching every link fresh would be slow, and every big platform caches previews the same way. The problem with WhatsApp is not the cache. It is the missing reset button. On Facebook you can clear a bad preview in thirty seconds. On WhatsApp you have to work around it.
+
+One more thing to know before you start fixing: the preview is built from the tags in your page, not from the page itself. If the tags say one thing and the page says another, WhatsApp shows what the tags say.
+
+## The image and title rules that matter on WhatsApp
+
+WhatsApp's preview looks nothing like the others. Facebook, X and LinkedIn show your image big, a wide card with the title and description underneath. WhatsApp shows a small square thumbnail on the left and a couple of lines of text on the right. That one difference decides which of your tags matter most, and it catches a lot of people out.
+
+- Image: use 1200 × 630 pixels, and never smaller than 300 × 200. WhatsApp crops the image into a square, so keep the subject in the middle and keep any text away from the edges.
+
+- Title: short enough for about two lines. A long title gets cut off mid-word, so put the point first and drop the extra words.
+
+- Description: one short sentence, about two lines. If the description runs long, WhatsApp cuts it, and the cut usually lands in the middle of the sentence that was doing the selling.
+
+- Image URL: a full https:// address, never a relative path like /images/post.jpg. The crawler fetches the image from the tag alone, so a relative path gives it nothing to fetch.
+
+- Page URL: set og:url to the full canonical address, so every share points at the same page and the same cached preview.
+
+The image rule is the one that bites hardest. A 1200 × 630 picture with the headline written across it looks great on Facebook, where the full width shows. On WhatsApp only the middle square survives, so the headline gets sliced at both ends. If your preview image carries words, put them in the centre.
+
+The title rule bites more quietly. On a wide Facebook card a long title has room to breathe. On WhatsApp the same title gets two short lines, and the words that fall off the end are usually the ones that made it worth reading. Write the title for the smallest card, not the biggest one.
+
+## How to force a fresh preview
+
+There is no button for this, so work through the four moves below in order. Skip ahead and you will waste time fighting a cache that was never the real problem.
+
+- Fix the tags first. Open your page source and check og:title, og:description and og:image are there, spelled right, with a full https:// image address. Run them through our Open Graph Preview Checker and fix what it flags. If the tags are still wrong, nothing below helps, because the crawler will fetch the same wrong tags again.
+
+- Re-scrape in Facebook's Sharing Debugger. Paste the URL, press Scrape Again, and check the preview it shows. WhatsApp and Facebook both use Meta's crawler, so a fresh scrape on Facebook often clears WhatsApp's saved copy too. Meta has never said this is a supported way to clear the WhatsApp cache, and it is not guaranteed. Try it first because it costs a minute.
+
+- Add a query string. Share the link as https://example.com/post?v=2 instead of https://example.com/post. To WhatsApp this is a new address, so it fetches a fresh preview instead of showing the saved one. Two warnings. The new address splits your share counts and analytics between the two versions, so use it for sharing, not as your permanent link. And it only works if your site serves the same page for the new address. If your server strips the query string or redirects it away, the trick fails. Keep the canonical tag pointed at the clean URL, as our guide on canonical URLs explains, and the search side stays tidy.
+
+- Send it fresh, to yourself first. Delete the old message and send the link again in a new message. Editing an old message does not refresh the preview, because the preview was built when the message was first sent. Send the link to yourself, or to one trusted contact, and check the preview there before it goes to the big group.
+
+If none of that works, the honest answer is to wait. The saved copy does expire on its own, even though nobody outside Meta will tell you when. In the meantime the query-string version keeps you moving, and it is the most reliable of the four moves, because a new address leaves WhatsApp with no saved copy to fall back on.
+
+## A worked check before you share
+
+Take the guide you are reading now as the example. Before it went out, the tags said: a title of 140 characters that ran past the second line on every platform, no og:image at all, and a description that was just the first paragraph of the page, cut off mid-sentence.
+
+Paste those tags into the Open Graph Preview Checker and the problems show up at once. The WhatsApp card has no thumbnail, because there is no image tag. The title spills past two lines. The description ends mid-thought. The checker scores it 40 out of 100 and lists each fault in plain words.
+
+The fixes take five minutes. Trim the title to 62 characters, front-loaded so the point survives two lines. Add an og:image pointing at a 1200 × 630 picture with the subject in the centre. Write a fresh one-sentence description of 140 characters instead of borrowing the first paragraph. Set og:url to the full page address and og:type to article. Run the tags through the checker again and the score comes back 100, with all four previews clean. Only then does the link go out.
+
+That order matters. Check first, share second. Every link you share before checking is a gamble, and the first preview is the one WhatsApp remembers. The checker is free and runs in your browser. Our Meta Tag Generator will write the tags for you if you would rather start from a form than from raw HTML.
+
+## Frequently asked questions
+
+### Does WhatsApp use Open Graph tags?
+
+Yes. WhatsApp reads the same og:title, og:description and og:image tags as Facebook, plus og:url. There are no WhatsApp-only tags to set. The difference is the layout and the cache, not the tags.
+
+### Why does WhatsApp show a different preview than Facebook?
+
+The layout is different. WhatsApp shows a small square thumbnail beside two lines of text, while Facebook shows a large wide image. The two apps also refresh their saved previews on different schedules, so one can show the new version while the other still shows the old one.
+
+### How long does WhatsApp cache a link preview?
+
+Meta does not publish a number. In practice the saved preview can stick around for days, and people report old previews lasting weeks. Anyone who quotes an exact number is guessing. If you cannot wait it out, the query-string trick in this guide is the way around it.
+
+### Will Facebook's Sharing Debugger always fix a WhatsApp preview?
+
+No. Re-scraping in the debugger often clears WhatsApp's saved copy too, because both apps use Meta's crawler, but Meta has never said this is a supported way to clear the WhatsApp cache. Try it first because it costs a minute, and fall back to the query-string trick if the preview does not change.
+
+### Does adding ?v=2 to a link hurt SEO?
+
+The version with the query string is a different address, so share counts and analytics split between the two. Point the canonical tag at the clean URL and the search side stays tidy. Use the trick for sharing, not as your permanent link.
+
+### Can I stop WhatsApp showing a preview at all?
+
+There is no setting that turns previews off. You can remove the preview for one message by tapping the small x on it in the compose box before you send. That only affects that message, not the link itself.
+
+## Related guides
+
+- Open Graph Protocol: Why Your Content Looks Broken on Social Media
+
+- What Is a Canonical URL and How to Set One
+
+- How Long Should a Meta Description Be?
+
+The next link you share is the place to start. Open our Open Graph Preview Checker , paste your page's tags, and fix what it flags before the link goes out. Five minutes now beats a stale preview sitting in a group chat for a week.

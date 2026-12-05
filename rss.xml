@@ -5,8 +5,15 @@
     <link>https://rankforgetool.com/blog</link>
     <description>Practical, plain-English guides on SEO, GEO, and browser-based tools from RankForge.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://rankforgetool.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Why WhatsApp Shows the Wrong Preview, and How to Force It to Update</title>
+      <link>https://rankforgetool.com/blog/why-whatsapp-shows-wrong-preview</link>
+      <guid isPermaLink="true">https://rankforgetool.com/blog/why-whatsapp-shows-wrong-preview</guid>
+      <description>WhatsApp caches the first link preview it fetches and has no debugger of its own. Here is why the wrong preview sticks, and how to force a fresh one.</description>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>How to Write Alt Text That Helps SEO and Accessibility</title>
       <link>https://rankforgetool.com/blog/how-to-write-alt-text-that-helps-seo-and-accessibility</link>
