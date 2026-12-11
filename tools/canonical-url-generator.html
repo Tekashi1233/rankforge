@@ -6,6 +6,7 @@
 <label><input type="checkbox" id="lower" checked> Lowercase host and path</label>
 <label><input type="checkbox" id="slash"> Remove trailing slash (except homepage)</label>
 <label><input type="checkbox" id="params" checked> Strip common tracking parameters</label>
+<p style="margin-top:12px"><button class="btn g" id="cusample" type="button">Try Sample</button></p>
 </div><div class="box"><b>Generated canonical tag</b>
 <pre id="co" style="margin-top:10px">&lt;link rel="canonical" href="https://example.com/blog/post"&gt;</pre>
 <button class="btn" data-copy="co">Copy tag</button>
@@ -114,4 +115,4 @@ function gen(){
 }
 ['cu','https','lower','slash','params'].forEach(function(i){$(i).addEventListener('input',gen);$(i).addEventListener('change',gen)});
 gen();
-</script></body></html>
+</script><script>document.getElementById('cusample').addEventListener('click',function(){var i=document.getElementById('cu');i.value='http://www.Example.com/Blog/My-Post/?utm_source=newsletter&fbclid=abc123';i.dispatchEvent(new Event('input',{bubbles:true}))});</script></body></html>

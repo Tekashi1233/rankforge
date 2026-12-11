@@ -41,6 +41,7 @@
 <label>HTML or text with headings</label>
 <textarea id="src" rows="12" placeholder="Paste the page HTML or text that contains H1–H6 tags or Markdown-style headings..."></textarea>
 <button class="btn" id="go" style="margin-top:12px">Analyse headings</button>
+<button class="btn g" id="srcsample" type="button" style="margin-top:12px">Try Sample</button>
 </div>
 <div class="box">
 <b>Results</b>
@@ -175,5 +176,5 @@ H3: Storage tips</pre>
   document.getElementById('go').addEventListener('click', analyse);
 })();
 </script>
-</body>
+<script>document.getElementById('srcsample').addEventListener('click',function(){document.getElementById('src').value="\u003ch1>How to Bake Sourdough Bread at Home\u003c/h1>\n\u003cp>Intro paragraph.\u003c/p>\n\u003ch2>What you need\u003c/h2>\n\u003ch3>Ingredients\u003c/h3>\n\u003ch3>Equipment\u003c/h3>\n\u003ch2>Step by step\u003c/h2>\n\u003ch3>Mix and rest the dough\u003c/h3>\n\u003ch3>Shape and proof\u003c/h3>\n\u003ch2>Common mistakes\u003c/h2>\n\u003ch2>Frequently asked questions\u003c/h2>";document.getElementById('go').click()});</script></body>
 </html>
