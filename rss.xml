@@ -5,8 +5,15 @@
     <link>https://rankforgetool.com/blog</link>
     <description>Practical, plain-English guides on SEO, GEO, and browser-based tools from RankForge.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:00:00 GMT</lastBuildDate>
     <atom:link href="https://rankforgetool.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How to Compress Images for the Web Without Ruining Them</title>
+      <link>https://rankforgetool.com/blog/how-to-compress-images-for-web</link>
+      <guid isPermaLink="true">https://rankforgetool.com/blog/how-to-compress-images-for-web</guid>
+      <description>Big images slow your pages down. Learn how to resize and compress images for the web, pick WebP, JPEG or PNG, and keep them looking sharp.</description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Why WhatsApp Shows the Wrong Preview, and How to Force It to Update</title>
       <link>https://rankforgetool.com/blog/why-whatsapp-shows-wrong-preview</link>

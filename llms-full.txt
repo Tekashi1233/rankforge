@@ -66,9 +66,9 @@ Good SEO tools should not be locked behind expensive subscriptions. We build sim
 
 ## What we offer
 
-RankForge has 23 free tools, in four groups:
+RankForge has 24 free tools, in four groups:
 
-- Technical SEO: Meta Tag Generator , XML Sitemap Generator , Robots.txt Generator , Schema Markup Generator , Heading Structure Checker , Hreflang Generator , Slug Generator and Canonical URL Generator , plus Open Graph Preview Checker .
+- Technical SEO: Meta Tag Generator , XML Sitemap Generator , Robots.txt Generator , Schema Markup Generator , Heading Structure Checker , Hreflang Generator , Slug Generator and Canonical URL Generator , Open Graph Preview Checker and Image Compressor .
 
 - Content and readability: Word Counter , Keyword Density Checker , Readability Score Checker , Headline Analyzer , Text Case Converter , Lorem Ipsum Generator and Alt Text Checker .
 
@@ -76,7 +76,7 @@ RankForge has 23 free tools, in four groups:
 
 - Everyday utilities: Password Generator , URL Encoder / Decoder , Base64 Encoder / Decoder and UTM Campaign Builder .
 
-Alongside the tools, the blog publishes plain-English guides on SEO basics, keyword research, on-page and technical SEO, and GEO: how answer engines read pages, schema markup, sitemaps, headings, readability, headlines, meta descriptions, passwords, canonical URLs, Base64, URL encoding, UTM parameters, alt text, WhatsApp previews and more.
+Alongside the tools, the blog publishes plain-English guides on SEO basics, keyword research, on-page and technical SEO, and GEO: how answer engines read pages, schema markup, sitemaps, headings, readability, headlines, meta descriptions, passwords, canonical URLs, Base64, URL encoding, UTM parameters, alt text, WhatsApp previews, image compression and more.
 
 ## How RankForge grows
 
@@ -116,7 +116,7 @@ Browse free RankForge browser tools for SEO, including hreflang tags, schema mar
 
 Everything runs in your browser. No signup, no data sent to a server.
 
-GEO Score Checker 0–100 AI-search readiness score based on structure, stats and quotability Schema Markup Generator JSON-LD for Article, FAQ, Organization, Product and LocalBusiness XML Sitemap Generator Paste URLs and download a valid sitemap.xml for Google and Bing Meta Tag Generator Title, description and Open Graph tags with live Google preview Word & Character Counter Words, characters, sentences and estimated reading time Slug Generator Clean, SEO-friendly URL slugs from any title Robots.txt Generator Build crawl rules and download a ready robots.txt llms.txt Generator Create an llms.txt file with clear AI usage and citation rules Keyword Density Checker Most used words and phrases with density percentages Readability Score Checker Flesch Reading Ease score and approximate grade level Text Case Converter Upper, lower, title or sentence case in one click Password Generator Strong random passwords generated entirely in the browser Lorem Ipsum Generator Placeholder text by words, sentences or paragraphs AI Readiness Checker Check how ready a page is for AI search answers Heading Structure Checker Analyse H1–H6 order and spot hierarchy problems Hreflang Tag Generator Generate and validate alternate language link tags Headline Analyzer Score a headline for length, word balance and power words Canonical URL Generator Clean self-referencing canonical tag: HTTPS, no tracking params URL Encoder / Decoder Encode or decode any URL or text, including Arabic and emoji Base64 Encoder / Decoder Encode text to Base64 or decode it back, with a URL-safe mode UTM Campaign Builder Tagged campaign URLs with presets for Google, Facebook, YouTube and email Alt Text Checker Check alt text against the 125-character guideline, or get a suggestion from a description Open Graph Preview Checker See how a link looks on Facebook, X, LinkedIn and WhatsApp, with missing-tag warnings
+GEO Score Checker 0–100 AI-search readiness score based on structure, stats and quotability Schema Markup Generator JSON-LD for Article, FAQ, Organization, Product and LocalBusiness XML Sitemap Generator Paste URLs and download a valid sitemap.xml for Google and Bing Meta Tag Generator Title, description and Open Graph tags with live Google preview Word & Character Counter Words, characters, sentences and estimated reading time Slug Generator Clean, SEO-friendly URL slugs from any title Robots.txt Generator Build crawl rules and download a ready robots.txt llms.txt Generator Create an llms.txt file with clear AI usage and citation rules Keyword Density Checker Most used words and phrases with density percentages Readability Score Checker Flesch Reading Ease score and approximate grade level Text Case Converter Upper, lower, title or sentence case in one click Password Generator Strong random passwords generated entirely in the browser Lorem Ipsum Generator Placeholder text by words, sentences or paragraphs AI Readiness Checker Check how ready a page is for AI search answers Heading Structure Checker Analyse H1–H6 order and spot hierarchy problems Hreflang Tag Generator Generate and validate alternate language link tags Headline Analyzer Score a headline for length, word balance and power words Canonical URL Generator Clean self-referencing canonical tag: HTTPS, no tracking params URL Encoder / Decoder Encode or decode any URL or text, including Arabic and emoji Base64 Encoder / Decoder Encode text to Base64 or decode it back, with a URL-safe mode UTM Campaign Builder Tagged campaign URLs with presets for Google, Facebook, YouTube and email Alt Text Checker Check alt text against the 125-character guideline, or get a suggestion from a description Open Graph Preview Checker See how a link looks on Facebook, X, LinkedIn and WhatsApp, with missing-tag warnings Image Compressor Resize and compress images to WebP, JPEG or PNG in your browser, nothing uploaded
 
 ---
 
@@ -130,7 +130,7 @@ Practical, plain-English guides on SEO, GEO, schema, sitemaps, readability, keyw
 
 Plain-English guides on SEO, GEO and the tools that support them.
 
-Why WhatsApp Shows the Wrong Preview WhatsApp caches previews hard and has no debugger: why it sticks, and how to force a fresh one How to Write Alt Text That Helps SEO and Accessibility Short descriptions that tell screen readers and Google what your images show What Are UTM Parameters and How to Use Them Tagged links that show which post, ad or email sent each visitor Where Base64 Shows Up and What It Does Base64 hides in email, logins and data URLs: what it does and what it cannot do When URLs Need Encoding (and When They Don't) Spaces, Arabic text and & inside a value break links quietly: how to fix them What Is a Canonical URL and How to Set One How canonical tags stop duplicate-content problems and how to add one How to Write Headlines That Get Clicks What makes a headline clear and specific, and how to test yours How to Optimize Content for GEO Success in 2027 Practical steps to make your content ready for AI answer engines What Is GEO? Generative Engine Optimization Explained Beginner guide to GEO and how it differs from traditional SEO What Is Schema Markup and How to Add It Why schema matters for Google and AI systems, and how to add JSON-LD What Is an XML Sitemap and How to Create One Why sitemaps still matter and how to build and submit one What Is an llms.txt File and Should You Add One? How llms.txt differs from robots.txt and when it helps GEO How LLMs and Answer Engines Read Webpages Differences between traditional crawlers and modern AI systems Open Graph Protocol: Why Content Looks Broken on Social Fix missing og:title, description and image tags What Is SEO and How Does It Work in 2026? Crawl, index, rank — and a simple plan you can start this week On-Page SEO Checklist for Beginners Practical checklist you can work through page by page How to Do Keyword Research for Free Find useful keywords without paid tools What Is Keyword Density? Why there is no perfect percentage and how to place keywords naturally What Is a Readability Score? Flesch Reading Ease and why clear writing helps SEO and AI How Long Should a Meta Description Be? Recommended length and tips for better click-through rates How Many Words Should a Blog Post Be? Word count guidelines that actually help readers and search engines How to Write SEO-Friendly URL Slugs Clean, readable slugs that support rankings and sharing Title Case vs Sentence Case for Headlines Which style to use and when What Is a Robots.txt File? Rules, common examples and mistakes to avoid What Is Lorem Ipsum? When placeholder text helps and when it hurts How to Create a Strong Password Practical tips for passwords that stay hard to guess What Is Heading Structure and How to Check It Why H1–H6 order matters for readers, SEO and AI systems
+How to Compress Images for the Web Resize first, then WebP at quality 80: shrink phone photos without ruining them Why WhatsApp Shows the Wrong Preview WhatsApp caches previews hard and has no debugger: why it sticks, and how to force a fresh one How to Write Alt Text That Helps SEO and Accessibility Short descriptions that tell screen readers and Google what your images show What Are UTM Parameters and How to Use Them Tagged links that show which post, ad or email sent each visitor Where Base64 Shows Up and What It Does Base64 hides in email, logins and data URLs: what it does and what it cannot do When URLs Need Encoding (and When They Don't) Spaces, Arabic text and & inside a value break links quietly: how to fix them What Is a Canonical URL and How to Set One How canonical tags stop duplicate-content problems and how to add one How to Write Headlines That Get Clicks What makes a headline clear and specific, and how to test yours How to Optimize Content for GEO Success in 2027 Practical steps to make your content ready for AI answer engines What Is GEO? Generative Engine Optimization Explained Beginner guide to GEO and how it differs from traditional SEO What Is Schema Markup and How to Add It Why schema matters for Google and AI systems, and how to add JSON-LD What Is an XML Sitemap and How to Create One Why sitemaps still matter and how to build and submit one What Is an llms.txt File and Should You Add One? How llms.txt differs from robots.txt and when it helps GEO How LLMs and Answer Engines Read Webpages Differences between traditional crawlers and modern AI systems Open Graph Protocol: Why Content Looks Broken on Social Fix missing og:title, description and image tags What Is SEO and How Does It Work in 2026? Crawl, index, rank — and a simple plan you can start this week On-Page SEO Checklist for Beginners Practical checklist you can work through page by page How to Do Keyword Research for Free Find useful keywords without paid tools What Is Keyword Density? Why there is no perfect percentage and how to place keywords naturally What Is a Readability Score? Flesch Reading Ease and why clear writing helps SEO and AI How Long Should a Meta Description Be? Recommended length and tips for better click-through rates How Many Words Should a Blog Post Be? Word count guidelines that actually help readers and search engines How to Write SEO-Friendly URL Slugs Clean, readable slugs that support rankings and sharing Title Case vs Sentence Case for Headlines Which style to use and when What Is a Robots.txt File? Rules, common examples and mistakes to avoid What Is Lorem Ipsum? When placeholder text helps and when it hurts How to Create a Strong Password Practical tips for passwords that stay hard to guess What Is Heading Structure and How to Check It Why H1–H6 order matters for readers, SEO and AI systems
 
 ---
 
@@ -1132,6 +1132,98 @@ No. Hreflang is only for pages that exist in more than one language or regional 
 Can I put hreflang in the sitemap instead of the page?
 
 Yes. Search engines accept hreflang in an XML sitemap as well as in the page head. Pick one method for each set of pages and keep it consistent.
+
+---
+
+## Image Compressor - Free, No Upload | RankForge
+
+URL: https://rankforgetool.com/tools/image-compressor
+
+Compress and resize images in your browser. Convert to WebP, JPEG or PNG, set a max width and quality, and download. Free, no sign-up, nothing uploaded.
+
+# Image Compressor
+
+Shrink an image before you upload it to your site. Resize it, convert it to WebP, JPEG or PNG, and download the smaller file. Everything happens in your browser, so the image is never uploaded anywhere.
+
+Drop an image here , or pick one from your device.
+
+Try a sample image Clear
+
+Max width (pixels) Keep original width 1920 (full-width hero) 1600 1200 (blog image) 800 600
+
+Output format WebP (smallest, modern browsers) JPEG (photos, works everywhere) PNG (transparency, logos)
+
+Quality: 80
+
+Compress image Download compressed image
+
+Pick an image above, then press "Compress image". A good starting point for a blog photo is max width 1200, WebP, quality 80.
+
+### Original
+
+### Compressed
+
+## How to use this image compressor
+
+Drop your image into the box, or pick it from your device. Set a max width, choose a format, and press "Compress image". The tool draws the image onto a canvas at the new size, re-encodes it at the quality you picked, and shows you both files side by side with their sizes, so you can see exactly what you saved before you download anything. If the result looks soft, raise the quality a little and compress again. If it is still heavy, drop the max width first. Shrinking the dimensions usually saves far more than squeezing the quality slider.
+
+One honest limit: this tool handles one image at a time, and it re-encodes the picture from scratch. That strips the camera metadata, which is usually a good thing for privacy, but it also means an animated GIF comes out as a still frame. Keep your original file. The compressed copy is for the web, not a replacement for your master.
+
+## Why it matters
+
+Images are usually the heaviest thing on a page. A photo straight off a phone can be several megabytes and thousands of pixels wide, yet it gets displayed in a column a few hundred pixels across. Every visitor pays for those extra pixels with a slower load, and people on mobile data pay the most. Search engines measure how fast your pages load, and a bloated hero image is one of the easiest ways to fail that test. Compressing before upload is a five-minute job that fixes the problem at the source, instead of asking a plugin to clean up after you.
+
+## Which settings should you pick?
+
+Use Max width Format Quality Blog post image 1200 WebP 75 to 85 Full-width hero banner 1920 WebP or JPEG 70 to 80 Product photo 1200 to 1600 WebP or JPEG 80 to 90 Logo or icon with transparency Actual display size, times two PNG or WebP Not used for PNG Screenshot with small text Keep original PNG or WebP 90 or higher
+
+WebP gives you the smallest files for photos and it keeps transparency, which is why it is the default here. JPEG is the safe fallback for photos when a platform refuses WebP. PNG is lossless, so it suits logos, icons and screenshots, but a PNG photo is often bigger than the JPEG you started with. The tool warns you when the compressed file comes out larger than the original, because that happens more often than people expect.
+
+## Common mistakes to avoid
+
+- Uploading a 4000-pixel phone photo and letting the page shrink it with CSS. The visitor still downloads all 4000 pixels.
+
+- Compressing the same JPEG again and again. Each save throws away a little more detail, so always start from the original.
+
+- Saving a photo as PNG to "keep the quality". You keep the quality and multiply the file size.
+
+- Pushing quality to 100. The last few points add a lot of bytes for a difference nobody can see on screen.
+
+- Forgetting the alt text after fixing the file. A fast image nobody can understand is only half the job done.
+
+## Frequently asked questions
+
+Is my image uploaded to a server?
+
+No. The image is read and compressed entirely in your browser using a canvas. Nothing is sent to RankForge or stored anywhere. You can disconnect from the internet after the page loads and the tool still works.
+
+What quality setting should I use?
+
+Start at 80 for WebP or JPEG photos. Most people cannot tell 80 from the original at normal viewing size, and the file is much smaller. Drop to 70 for big background banners. Go to 90 only for product photos or images with fine detail people will zoom into.
+
+Why did my compressed file come out bigger?
+
+It happens when the original was already well compressed, or when you convert a photo to PNG, which stores every pixel exactly. The tool flags it when it happens. Try WebP, lower the quality a little, or reduce the max width. If it is still bigger, your original was already fine and you should just use that.
+
+Does compressing remove my photo's location data?
+
+Yes. The tool redraws the image from its pixels, so camera metadata such as GPS location, device model and timestamps does not carry over. That is a privacy bonus when you publish photos taken on your phone, but keep the original if you need that data for yourself.
+
+What happens to transparent and animated images?
+
+Transparency survives in WebP and PNG output. JPEG has no transparency, so clear areas are filled with white and the tool tells you. Animated GIFs and animated WebP files come out as a single still frame, so do not use this tool on animations you want to keep moving.
+
+How small should a blog image be?
+
+There is no official number, but a 1200-pixel-wide WebP photo at quality 80 usually lands in the tens or low hundreds of kilobytes. If your blog image is still over half a megabyte, check the dimensions first. Width is almost always the problem, not the quality setting.
+
+## Read the guide
+
+How to Compress Images for the Web Without Ruining Them
+
+## More free tools
+
+Alt Text Checker · Open Graph Preview Checker · Meta Tag Generator
 
 ---
 
@@ -3352,6 +3444,106 @@ Only if the topic has grown or readers are asking questions the post does not an
 ## Conclusion
 
 Write as many words as the topic deserves and no more. Focus on answering the question better than anyone else, and keep your structure easy to read. For ideas on topics, see How to Do Keyword Research for Free .
+
+---
+
+## How to Compress Images for the Web | RankForge
+
+URL: https://rankforgetool.com/blog/how-to-compress-images-for-web
+
+Big images slow your pages down. Learn how to resize and compress images for the web, pick WebP, JPEG or PNG, and keep them looking sharp.
+
+← Blog · Published December 12, 2026
+
+# How to Compress Images for the Web Without Ruining Them
+
+You take a photo on your phone, drop it into your blog post, and hit publish. The post looks fine on your screen. What you don't see is that the photo is 4000 pixels wide and weighs several megabytes, and every visitor now downloads all of it just to look at a picture displayed a few hundred pixels across. On a fast connection nobody notices. On mobile data, your page crawls.
+
+This is the single easiest speed problem to fix, and you can do it before the image ever reaches your site. Our free Image Compressor resizes and compresses an image right in your browser, so nothing gets uploaded anywhere. This guide explains the settings to pick, and why the order you do things in matters more than the tool you use.
+
+Quick answer: Resize the image to the width it will actually display at, about 1200 pixels for a blog photo, then save it as WebP at quality 75 to 85. That one habit turns most multi-megabyte phone photos into files of a few hundred kilobytes or less, with no visible loss at normal viewing size.
+
+## Resize first. Compress second.
+
+People reach for the quality slider first, and that's the wrong end of the problem. Quality controls how much detail the format throws away. Dimensions control how many pixels exist at all. A 4000 by 3000 photo has twelve million pixels. Displayed at 800 pixels wide on your page, most of those pixels are never seen. They are downloaded, decoded, and then scaled down by the browser. Pure waste.
+
+So start with the display size. If your blog column is around 700 pixels wide, an image 1200 pixels wide still gives you headroom for sharp screens that render at double density, and for the day you reuse the image somewhere bigger. A full-width hero banner earns 1920 pixels. A thumbnail in a sidebar earns a few hundred. I see people upload 3000-pixel images for slots that show them at 300 pixels, and then wonder why the page feels heavy.
+
+One warning: never upscale. If your source image is 600 pixels wide and the slot is 1200, stretching it will not invent detail. It will just look soft and weigh more. Use the image at its real size, or find a bigger source.
+
+## Pick the format for the job
+
+WebP is my default for almost everything now. For photos it produces smaller files than JPEG at similar quality, it keeps transparency when you need it, and every modern browser reads it. If a platform refuses WebP, and a few older upload forms still do, fall back to JPEG for photos. JPEG has been around forever and works everywhere, it just cannot do transparency, so clear areas get filled in.
+
+PNG is the one people misuse. PNG is lossless, which sounds like quality, and for a logo, an icon or a screenshot with small text it is exactly right. For a photograph it is a trap. A photo saved as PNG can be several times heavier than the same photo as WebP, because PNG stores every pixel exactly, including all the noise your camera sensor added. If your compressed file comes out bigger than the original, a PNG photo is the usual suspect.
+
+What about the file name while you're at it? Rename IMG_4821.jpg to something a human would search for, like compressed-blog-image-example.webp . It takes five seconds, and it is one more small signal about what the image shows. Pair it with proper alt text and you're most of the way there. Our guide on how to write alt text covers that half of the job.
+
+## The quality slider, honestly
+
+Quality 100 sounds safe and almost never is. The last few points on the slider add a lot of bytes for a difference you cannot see on a screen. For WebP and JPEG photos, quality 80 is a sane starting point. Background banners that sit under text can go to 70. Product photos that shoppers zoom into can justify 90.
+
+Don't trust my numbers blindly, though. Compress the image, look at it at the size it will display, and compare. Skies, gradients and skin tones show compression damage first, usually as blocky patches or banding. Text inside an image falls apart fast too, which is why screenshots want PNG or a high quality setting. If it looks clean at display size, ship it. Nobody is inspecting your blog photo at 400 percent zoom, and if they are, they have bigger problems.
+
+And keep your originals. JPEG and WebP compression discards detail for good. Compressing an already compressed file discards more, every single time, like photocopying a photocopy. Work from the original, save the web version separately, and you can always redo it if your layout changes.
+
+## A worked example
+
+Say you have a phone photo that is 4032 by 3024 pixels and 3.8 MB. It is going into a blog post, displayed about 760 pixels wide. Drop it into the Image Compressor , set max width to 1200, format to WebP, quality to 80, and compress. You will typically land somewhere in the low hundreds of kilobytes, sometimes under a hundred, depending on how busy the photo is. A plain sky compresses to almost nothing. A detailed forest scene holds on to more bytes, because there is more real detail to store.
+
+That is the honest shape of it: no fixed saving percentage, because it depends on the picture. Anyone promising you an exact number before seeing your image is guessing. What I can promise is the direction. Resize plus WebP plus quality 80 beats uploading the raw phone photo every time, usually by a lot.
+
+While you're fixing images, check the one that shows when your post gets shared. A heavy or missing share image hurts you in a different way, and our Open Graph Preview Checker shows you exactly what Facebook, X, LinkedIn and WhatsApp will display.
+
+## What compression cannot fix
+
+Compression shrinks files. It does not rescue a blurry photo, a badly cropped one, or a page with forty images where six would do. If the source is soft, the compressed version is soft and smaller. If your page loads slowly because of a heavy theme, a pile of scripts or slow hosting, lighter images help but they won't save you on their own. I'd rather tell you that plainly than sell compression as a cure-all.
+
+It also strips camera metadata, including GPS location, when you re-encode through a browser tool like ours. For publishing, that's a privacy win. Just remember the web copy is not your archive. Keep the original somewhere safe.
+
+## Before you upload, run this check
+
+- Width matches the slot: about 1200 pixels for blog images, 1920 for hero banners, no upscaling.
+
+- Format matches the job: WebP by default, JPEG as the photo fallback, PNG for logos and screenshots.
+
+- Quality sits between 75 and 85 for photos, and the result looks clean at display size.
+
+- File name describes the image in plain words, and the alt text is written for a human.
+
+- The compressed file is actually smaller than the original. If it isn't, your original was already fine.
+
+## Frequently asked questions
+
+### What is the best image format for a website?
+
+WebP for most photos and graphics, because it gives small files and keeps transparency. JPEG is the fallback for photos when a platform will not accept WebP. PNG suits logos, icons and screenshots, but it makes photos heavy.
+
+### How wide should a blog image be?
+
+Around 1200 pixels wide covers most blog layouts, including screens that render images at double density. A full-width hero banner may need 1920 pixels. Anything wider than the space it sits in is weight your visitors download for nothing.
+
+### Does compressing an image hurt its quality?
+
+JPEG and WebP compression throws away some detail, but at quality 75 to 85 the loss is hard to see at normal viewing size. The damage shows up when you compress the same file again and again, so always work from the original.
+
+### Should I compress images before or after uploading?
+
+Before. Compressing first means the small file is what gets stored and served. Relying on a plugin or theme to shrink a huge upload works, but you are trusting it to catch every image, and the original still sits on your server.
+
+### Why is my compressed image bigger than the original?
+
+Usually because the original was already well compressed, or because you saved a photo as PNG, which stores every pixel exactly. Switch to WebP, lower the quality a little, or reduce the width. If it stays bigger, keep the original.
+
+## Related guides
+
+- How to Write Alt Text That Helps SEO and Accessibility
+
+- On-Page SEO Checklist for Beginners
+
+- Why WhatsApp Shows the Wrong Preview, and How to Force It to Update
+
+Start with the heaviest image on your site, probably the one on your homepage or your newest post. Open the Image Compressor , set max width 1200, WebP, quality 80, and see what it saves you. Then do the next one. That is the whole system.
 
 ---
 

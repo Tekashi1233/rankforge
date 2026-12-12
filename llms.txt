@@ -1,6 +1,6 @@
 # RankForge
 
-> RankForge provides free browser-based SEO and GEO tools that run entirely on the user's device. No sign-up required. Tools include meta tag generator, headline analyzer, word counter, slug generator, robots.txt generator, keyword density checker, readability score checker, text case converter, password generator, lorem ipsum generator, AI readiness checker, GEO score checker, schema markup generator, XML sitemap generator, heading structure checker, hreflang generator, canonical URL generator, llms.txt generator, URL encoder / decoder, Base64 encoder / decoder, UTM campaign builder, alt text checker and Open Graph preview checker. The site also publishes plain-English beginner guides on SEO and Generative Engine Optimization, including a guide on WhatsApp link previews.
+> RankForge provides free browser-based SEO and GEO tools that run entirely on the user's device. No sign-up required. Tools include meta tag generator, headline analyzer, word counter, slug generator, robots.txt generator, keyword density checker, readability score checker, text case converter, password generator, lorem ipsum generator, AI readiness checker, GEO score checker, schema markup generator, XML sitemap generator, heading structure checker, hreflang generator, canonical URL generator, llms.txt generator, URL encoder / decoder, Base64 encoder / decoder, UTM campaign builder, alt text checker, Open Graph preview checker and image compressor. The site also publishes plain-English beginner guides on SEO and Generative Engine Optimization, including guides on WhatsApp link previews and compressing images for the web.
 
 RankForge is privacy-first: nothing users type is sent to a server. All tools work on mobile and desktop.
 
@@ -29,6 +29,7 @@ RankForge is privacy-first: nothing users type is sent to a server. All tools wo
 - [UTM Campaign Builder](https://rankforgetool.com/tools/utm-campaign-builder): Build tagged campaign URLs with utm_source, utm_medium, utm_campaign, utm_term and utm_content, with presets for Google, Facebook, YouTube and email
 - [Alt Text Checker](https://rankforgetool.com/tools/alt-text-checker): Check alt text against the 125-character guideline, or get a suggested alt from a description of the image
 - [Open Graph Preview Checker](https://rankforgetool.com/tools/open-graph-preview-checker): See how a link looks on Facebook, X, LinkedIn and WhatsApp, with warnings for missing Open Graph tags
+- [Image Compressor](https://rankforgetool.com/tools/image-compressor): Resize and compress images to WebP, JPEG or PNG in the browser, with before and after sizes and nothing uploaded
 
 ## Guides
 
@@ -59,6 +60,7 @@ RankForge is privacy-first: nothing users type is sent to a server. All tools wo
 - [What Are UTM Parameters and How to Use Them](https://rankforgetool.com/blog/what-are-utm-parameters-and-how-to-use-them): What UTM parameters are, how to build tagged links, and the mistakes that wreck your reports
 - [How to Write Alt Text That Helps SEO and Accessibility](https://rankforgetool.com/blog/how-to-write-alt-text-that-helps-seo-and-accessibility): How to write alt text that works for screen readers and search, with examples and the 125-character guideline
 - [Why WhatsApp Shows the Wrong Preview, and How to Force It to Update](https://rankforgetool.com/blog/why-whatsapp-shows-wrong-preview): Why WhatsApp caches link previews and has no debugger, and how to force a fresh preview
+- [How to Compress Images for the Web Without Ruining Them](https://rankforgetool.com/blog/how-to-compress-images-for-web): Resize first, then save as WebP at quality 75 to 85, and how to pick between WebP, JPEG and PNG
 
 ## Optional
 
