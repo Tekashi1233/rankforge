@@ -642,3 +642,17 @@ a.card:focus-visible,
     animation-iteration-count: 1 !important;
   }
 }
+
+/* --- 2026-12-13: blog index dates/byline, related tools, tool groups --- */
+.card.post .pmeta{display:block;margin-top:12px;font-size:13px;color:var(--m,#6b7280);font-weight:500}
+.card.post .pmeta time{font-variant-numeric:tabular-nums}
+.tgroup .grid{margin-top:14px}
+.tgroup .lead{max-width:640px}
+.author-box{border:1px solid var(--l,#e5e7eb);border-radius:16px;padding:22px 24px;margin:40px 0 0;background:#fafafa}
+.author-box h2{font-size:17px;margin:0 0 8px}
+.author-box p{margin:0;font-size:15px;line-height:1.6;color:var(--m,#4b5563)}
+.author-box a{font-weight:600}
+.srcs{font-size:14px;color:var(--m,#4b5563);border-top:1px solid var(--l,#e5e7eb);margin-top:36px;padding-top:18px}
+.srcs h2{font-size:15px;margin:0 0 8px;color:var(--n,#0B1F4B)}
+.srcs ul{margin:0;padding-left:1.1em}
+.srcs li{margin:0 0 5px}
