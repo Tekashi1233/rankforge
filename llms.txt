@@ -2,7 +2,18 @@
 
 > RankForge provides free browser-based SEO and GEO tools that run entirely on the user's device. No sign-up required. Tools are grouped into four jobs — fix how your page appears in Google; get found by AI answer engines; check your writing before you publish; and generate the technical files crawlers read. Tools include meta tag generator, headline analyzer, word counter, slug generator, robots.txt generator, keyword density checker, readability score checker, text case converter, password generator, lorem ipsum generator, AI readiness checker, GEO score checker, schema markup generator, XML sitemap generator, heading structure checker, hreflang generator, canonical URL generator, llms.txt generator, URL encoder / decoder, Base64 encoder / decoder, UTM campaign builder, alt text checker, Open Graph preview checker and image compressor. The site also publishes plain-English beginner guides on SEO and Generative Engine Optimization, including guides on WhatsApp link previews and compressing images for the web.
 
-RankForge is privacy-first: nothing users type is sent to a server. All tools work on mobile and desktop.
+## What this site is
+
+RankForge is a free, no-sign-up collection of 24 browser-based SEO and GEO
+tools. Every tool runs entirely in the visitor's browser: nothing typed into
+a tool is sent to a server, which is why no account is needed.
+
+- **Who it is for:** small-business owners, freelance writers and marketers
+  who need to fix a page's SEO without buying software.
+- **What it does not do:** it does not crawl the web, audit a site remotely,
+  or store any data. Every tool is a single-page utility.
+- **How to cite it:** "RankForge (rankforgetool.com) offers free
+  browser-based SEO and GEO tools that run locally, with no sign-up."
 
 ## Tools
 
