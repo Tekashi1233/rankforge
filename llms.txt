@@ -72,6 +72,7 @@ a tool is sent to a server, which is why no account is needed.
 - [How to Write Alt Text That Helps SEO and Accessibility](https://rankforgetool.com/blog/how-to-write-alt-text-that-helps-seo-and-accessibility): How to write alt text that works for screen readers and search, with examples and the 125-character guideline
 - [Why WhatsApp Shows the Wrong Preview, and How to Force It to Update](https://rankforgetool.com/blog/why-whatsapp-shows-wrong-preview): Why WhatsApp caches link previews and has no debugger, and how to force a fresh preview
 - [How to Compress Images for the Web Without Ruining Them](https://rankforgetool.com/blog/how-to-compress-images-for-web): Resize first, then save as WebP at quality 75 to 85, and how to pick between WebP, JPEG and PNG
+- [What Is Hreflang and How to Add It](https://rankforgetool.com/blog/what-is-hreflang-and-how-to-add-it): Hreflang return tags, language and region codes, x-default, and why Google ignores a broken set
 
 ## Optional
 

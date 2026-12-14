@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>What Is Hreflang and How to Add It | RankForge</title>
+<meta name="description" content="Hreflang tags tell Google which language version to show each visitor. Learn the format, x-default, and the mistakes that break them, with examples.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="../favicon.png">
+<link rel="alternate" type="application/rss+xml" title="RankForge SEO Blog" href="https://rankforgetool.com/rss.xml">
+<link rel="canonical" href="https://rankforgetool.com/blog/what-is-hreflang-and-how-to-add-it">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RankForge">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="What Is Hreflang and How to Add It | RankForge">
+<meta property="og:description" content="Hreflang tags tell Google which language version to show each visitor. Learn the format, x-default, and the mistakes that break them, with examples.">
+<meta property="og:url" content="https://rankforgetool.com/blog/what-is-hreflang-and-how-to-add-it">
+<meta property="og:image" content="https://rankforgetool.com/images/blog/what-is-hreflang-and-how-to-add-it.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="What Is Hreflang and How to Add It | RankForge">
+<meta name="twitter:description" content="Hreflang tags tell Google which language version to show each visitor. Learn the format, x-default, and the mistakes that break them, with examples.">
+<meta name="twitter:image" content="https://rankforgetool.com/images/blog/what-is-hreflang-and-how-to-add-it.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://rankforgetool.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://rankforgetool.com/blog"},{"@type":"ListItem","position":3,"name":"What Is Hreflang and How to Add It","item":"https://rankforgetool.com/blog/what-is-hreflang-and-how-to-add-it"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"What Is Hreflang and How to Add It Without Breaking It","description":"Hreflang tags tell Google which language version to show each visitor. Learn the format, x-default, and the mistakes that break them, with examples.","url":"https://rankforgetool.com/blog/what-is-hreflang-and-how-to-add-it","image":"https://rankforgetool.com/images/blog/what-is-hreflang-and-how-to-add-it.jpg","mainEntityOfPage":"https://rankforgetool.com/blog/what-is-hreflang-and-how-to-add-it","datePublished":"2026-12-14","dateModified":"2026-12-14","author":{"@type":"Person","name":"Abdullah","url":"https://rankforgetool.com/about","@id":"https://rankforgetool.com/about#abdullah"},"publisher":{"@type":"Organization","name":"RankForge","url":"https://rankforgetool.com/","logo":{"@type":"ImageObject","url":"https://rankforgetool.com/favicon.png"}},"inLanguage":"en"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need hreflang if my site has only one language?","acceptedAnswer":{"@type":"Answer","text":"No. Hreflang only matters when the same page exists in more than one language or regional version. A single-language site has nothing to annotate, and adding the tags changes nothing."}},{"@type":"Question","name":"Does hreflang help my pages rank higher?","acceptedAnswer":{"@type":"Answer","text":"Not directly. It does not add ranking power. It tells Google which version to show a searcher, so a Spanish speaker sees the Spanish page instead of the English one. The right version in front of the right person is the whole point."}},{"@type":"Question","name":"What does x-default mean in hreflang?","acceptedAnswer":{"@type":"Answer","text":"It points to the fallback page for visitors whose language or region is not covered by any other tag. That is often a language selector or a general landing page. It is optional, but Google recommends it."}},{"@type":"Question","name":"Should hreflang go in the page head or the sitemap?","acceptedAnswer":{"@type":"Answer","text":"Either works. Google accepts hreflang in the HTML head, in HTTP headers, or in an XML sitemap. Pick one method for each set of pages and keep it consistent, because mixing methods makes mistakes hard to spot."}},{"@type":"Question","name":"Why is Google ignoring my hreflang tags?","acceptedAnswer":{"@type":"Answer","text":"The usual causes are missing return tags, a wrong language or region code, URLs that redirect or return an error, or a canonical tag pointing at a different version. Google needs the full set to confirm itself before it trusts it."}}]}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5929540692555853" crossorigin="anonymous" data-rankforge-adsense="true"></script>
+</head>
+<body>
+<nav><div class="c ni"><a href="../" class="logo"><span class="lm"><img src="/images/logo.svg" alt="RankForge logo"></span>RankForge</a><ul class="nl" id="nl"><li><a href="../">Home</a></li><li><a href="../tools">Tools</a></li><li><a href="../blog">Blog</a></li><li><a href="../about">About</a></li><li><a href="../contact">Contact</a></li></ul><button id="mb" aria-label="Menu">☰</button></div></nav>
+<main><div class="pg"><div class="c art">
+<p class="meta"><a href="/blog">← Blog</a> · Published December 14, 2026</p>
+<h1 style="font-size:clamp(28px,4vw,40px);letter-spacing:-1px">What Is Hreflang and How to Add It Without Breaking It</h1><img src="/images/blog/what-is-hreflang-and-how-to-add-it.jpg" alt="Flat illustration of one web page branching into English, Arabic and Spanish versions" loading="lazy" width="1200" height="630">
+<p>You translated your best page into Spanish. You published it, linked to it from the menu, and waited. Then a friend in Madrid searches for it and Google shows her the English version. The Spanish page exists. Google just has no reliable way to know the two pages are the same page in different languages.</p>
+<p>That gap is what hreflang fills. It is a small set of tags you add to each version of a page, listing every other version. Get it right and Google can match the searcher to the right language. Get it slightly wrong and Google quietly ignores the whole set, which is why so many people think they added hreflang when they did not. Our free <a href="../tools/hreflang-generator">Hreflang Tag Generator</a> builds the tags for you. This guide explains what goes in them and where people trip.</p>
+<p class="note" style="margin:0 0 18px"><b>Quick answer:</b> Add one hreflang link tag per language or regional version of a page, including a tag that points at the page itself. Put the identical set on every version. Use a valid language code like <em>en</em> or <em>es</em>, add a region only when the content really differs by country, and finish with an <em>x-default</em> fallback.</p>
+
+<h2>What one tag actually says</h2>
+<p>Each tag is a normal link element with three parts that matter: <em>rel="alternate"</em>, an <em>hreflang</em> value naming the language, and an <em>href</em> pointing at that version. Say your pricing page exists in English, Spanish and Arabic. The set looks like this:</p>
+<pre><code>&lt;link rel="alternate" hreflang="en" href="https://example.com/en/pricing" /&gt;
+&lt;link rel="alternate" hreflang="es" href="https://example.com/es/pricing" /&gt;
+&lt;link rel="alternate" hreflang="ar" href="https://example.com/ar/pricing" /&gt;
+&lt;link rel="alternate" hreflang="x-default" href="https://example.com/pricing" /&gt;</code></pre>
+<p>Read it as a sentence: "this page also exists in English here, in Spanish here, in Arabic here, and if none of those fit you, start here." That last line is the x-default, and we will come back to it.</p>
+<p>Two details in that example do a lot of work. The URLs are full, absolute URLs, not relative paths like <em>/es/pricing</em>. And the set is complete. A page that lists its alternates but forgets itself is the most common broken setup I see.</p>
+
+<h2>The rule that breaks most setups: return tags</h2>
+<p>Hreflang has to confirm itself. If the English page says "my Spanish twin is over there," the Spanish page has to say the same thing back, with the same full set of tags. Google calls these return tags. If a page in the set does not link back, Google may ignore the annotation for that pair.</p>
+<p>In practice the fix is boring, which is good news. Build one set of tags for the group of pages, then paste that exact set into the head of every page in the group. Do not hand-edit one copy. Do not generate a fresh set per page and hope they match. Identical everywhere is the whole trick.</p>
+<p>This is also why hreflang gets harder as a site grows. Three languages means three tags per page. Ten languages across a thousand pages means every page carries ten tags, and adding one language means touching every page. At that size, putting hreflang in your <a href="what-is-an-xml-sitemap-and-how-to-create-one">XML sitemap</a> instead of the page head is often easier to maintain. Google accepts both. Pick one home for the tags and stick to it.</p>
+
+<h2>Language codes, region codes, and when to use each</h2>
+<p>The hreflang value uses standard codes. The language part is a two-letter ISO 639-1 code: <em>en</em> for English, <em>es</em> for Spanish, <em>ar</em> for Arabic, <em>ur</em> for Urdu. You can add a region with a hyphen and a two-letter country code, like <em>en-gb</em> for English aimed at the United Kingdom or <em>es-mx</em> for Spanish aimed at Mexico.</p>
+<p>Here is the part people get backwards. Add a region only when the page itself differs for that country: different prices, different shipping, different spelling, different law. If your English page serves everyone who reads English, plain <em>en</em> is correct and <em>en-us</em> is a needless restriction. A tag that is too specific can leave searchers in other countries with no matching version at all.</p>
+<p>One more trap: the region code is a country, not a language, and the pair has to be valid. <em>en-uk</em> looks plausible and is wrong, because the country code for the United Kingdom is GB. Google will not guess what you meant. It will drop the tag.</p>
+
+<h2>What x-default is for</h2>
+<p>Sooner or later a visitor arrives whose language you do not cover. A German speaker lands on a site with English, Spanish and Arabic versions. Which one should Google show? The x-default tag answers that. It points at your fallback, often a language picker page or your main landing page.</p>
+<p>It is optional. Google recommends it, and I would add it, because "no match" is a real case and you would rather choose the fallback than leave it to chance. What x-default is not: a fourth language, a place to stuff your homepage on every page, or a substitute for listing the real versions. It sits alongside the language tags, not instead of them.</p>
+
+<h2>Hreflang and canonical tags have to agree</h2>
+<p>Every page in an hreflang set should carry a canonical tag that points at itself. That sounds obvious until a template does something clever. If your Spanish page canonicalises to the English page, you are telling Google two opposite things: "this is the Spanish version, show it to Spanish speakers" and "this page is really that English page, index that one instead." Google resolves the argument by dropping the Spanish page, and your hreflang set falls apart with it.</p>
+<p>If canonical tags are new to you, our guide on <a href="what-is-a-canonical-url-and-how-to-set-one">what a canonical URL is and how to set one</a> covers the basics. The short version for multilingual sites: self-referencing canonical on every version, no exceptions.</p>
+<p>The same logic applies to the URLs inside the hreflang tags. Each one should be the final, indexable URL of that version. Not a redirect. Not a URL with tracking parameters. Not a page blocked in <a href="what-is-robots-txt-and-how-to-create-one">robots.txt</a> or marked noindex. If Google cannot crawl and index the page a tag points at, the tag is decoration.</p>
+
+<h2>What hreflang does not do</h2>
+<p>It does not make a page rank higher. It does not translate anything. It does not fix thin or machine-mangled translations, and it does not rescue a site where the Spanish version is a copy of the English one with the menu translated. Google still judges each version on its own content.</p>
+<p>It also is not a redirect. Adding hreflang will not send a visitor who lands on the wrong version to the right one. That is a separate job, done with a language switcher, a banner suggesting the other version, or careful redirects based on a choice the visitor made. Hreflang works earlier, at the moment Google picks which version to put in the results.</p>
+<p>And if your site has one language, stop here. You do not need any of this. I say that because I keep meeting single-language sites carrying hreflang tags copied from a tutorial. They do no harm, but they do nothing either, and dead code in the head helps nobody.</p>
+
+<h2>A five-minute check before you ship</h2>
+<ul>
+<li>Every version of the page carries the identical, complete set of tags, including a tag for itself.</li>
+<li>Language codes are valid two-letter codes, and region codes appear only where the content really differs by country.</li>
+<li>Every URL in the set is absolute, returns a 200 status, and is indexable.</li>
+<li>Each page canonicalises to itself, never to another language version.</li>
+<li>There is an x-default pointing at a sensible fallback page.</li>
+</ul>
+<p>Then view the source of two versions side by side and compare the sets character by character. It takes a minute and it catches the copy-paste slip that breaks everything.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>Do I need hreflang if my site has only one language?</h3>
+<p>No. Hreflang only matters when the same page exists in more than one language or regional version. A single-language site has nothing to annotate, and adding the tags changes nothing.</p>
+<h3>Does hreflang help my pages rank higher?</h3>
+<p>Not directly. It does not add ranking power. It tells Google which version to show a searcher, so a Spanish speaker sees the Spanish page instead of the English one. The right version in front of the right person is the whole point.</p>
+<h3>What does x-default mean in hreflang?</h3>
+<p>It points to the fallback page for visitors whose language or region is not covered by any other tag. That is often a language selector or a general landing page. It is optional, but Google recommends it.</p>
+<h3>Should hreflang go in the page head or the sitemap?</h3>
+<p>Either works. Google accepts hreflang in the HTML head, in HTTP headers, or in an XML sitemap. Pick one method for each set of pages and keep it consistent, because mixing methods makes mistakes hard to spot.</p>
+<h3>Why is Google ignoring my hreflang tags?</h3>
+<p>The usual causes are missing return tags, a wrong language or region code, URLs that redirect or return an error, or a canonical tag pointing at a different version. Google needs the full set to confirm itself before it trusts it.</p>
+
+<h2>Related guides</h2>
+<ul>
+<li><a href="what-is-a-canonical-url-and-how-to-set-one">What Is a Canonical URL and How to Set One</a></li>
+<li><a href="what-is-an-xml-sitemap-and-how-to-create-one">What Is an XML Sitemap and How to Create One</a></li>
+<li><a href="what-is-robots-txt-and-how-to-create-one">What Is a Robots.txt File? How to Create One</a></li>
+</ul>
+<section class="topic-cluster"><h2>Technical SEO: guides and tools in this cluster</h2><ul><li><a href="what-is-an-xml-sitemap-and-how-to-create-one">What Is an XML Sitemap?</a></li><li><a href="what-is-robots-txt-and-how-to-create-one">What Is Robots.txt?</a></li><li><a href="what-is-schema-markup-and-how-to-add-it">What Is Schema Markup?</a></li><li><a href="../tools/canonical-url-generator">Canonical URL Generator</a></li><li><a href="../tools/xml-sitemap-generator">XML Sitemap Generator</a></li><li><a href="../tools/robots-txt-generator">Robots.txt Generator</a></li><li><a href="../tools/hreflang-generator">Hreflang Tag Generator</a></li><li><a href="../tools/schema-markup-generator">Schema Markup Generator</a></li></ul></section>
+<p>Start with one page that exists in two languages. Put both URLs into the <a href="../tools/hreflang-generator">Hreflang Tag Generator</a>, add an x-default, and paste the same set into both pages. Check the return tags, then repeat for the next page. Small, identical, complete. That is the whole system.</p>
+</div></div><div class="srcs">
+<h2>Sources and further reading</h2>
+<ul>
+<li><a href="https://developers.google.com/search/docs/specialty/international/localized-versions" rel="noopener" target="_blank">Google Search Central — tell Google about localized versions of your page</a></li>
+<li><a href="https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites" rel="noopener" target="_blank">Google Search Central — managing multi-regional and multilingual sites</a></li>
+</ul>
+<p>RankForge cites primary documentation rather than other blogs. If a link has moved, search the title on the publisher's site.</p>
+</div>
+<div class="author-box">
+<h2>Written by Abdullah</h2>
+<p>Abdullah builds and maintains RankForge, and writes the guides behind each tool. The advice here comes from running the tools on real pages and checking it against Google's own documentation, which is linked under every guide. <a href="../about">More about RankForge</a>.</p>
+</div>
+</main>
+<footer><div class="c"><a href="../" class="logo"><span class="lm"><img src="/images/logo.svg" alt="RankForge logo"></span>RankForge</a><p style="margin-bottom:12px">Free SEO tools and guides.</p><a href="../tools">Tools</a><a href="../blog">Blog</a><a href="../about">About</a><a href="../contact">Contact</a><a href="../privacy">Privacy Policy</a><a href="../terms">Terms</a><a href="../disclaimer">Disclaimer</a><p style="margin-top:16px;font-size:13px">© 2026 RankForge. All rights reserved. Contact: <a href="mailto:hello@rankforgetool.com">hello@rankforgetool.com</a></p><p style="margin-top:16px;font-size:13px;line-height:1.9">Popular tools: <a href="/tools/meta-tag-generator">title &amp; meta description checker</a> · <a href="/tools/readability-score-checker">readability checker</a> · <a href="/tools/schema-markup-generator">schema markup generator</a> · <a href="/tools/xml-sitemap-generator">XML sitemap generator</a> · <a href="/tools/robots-txt-generator">robots.txt generator</a> · <a href="/tools/geo-score-checker">GEO score checker</a> · <a href="/tools/open-graph-preview-checker">Open Graph preview checker</a> · <a href="/tools/image-compressor">image compressor</a></p></div></footer>
+
+<script src="../app.js"></script>
+</body>
+</html>

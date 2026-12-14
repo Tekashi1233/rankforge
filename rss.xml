@@ -5,8 +5,15 @@
     <link>https://rankforgetool.com/blog</link>
     <description>Practical, plain-English guides on SEO, GEO, and browser-based tools from RankForge.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 03:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:34:52 +0000</lastBuildDate>
     <atom:link href="https://rankforgetool.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>What Is Hreflang and How to Add It Without Breaking It</title>
+      <link>https://rankforgetool.com/blog/what-is-hreflang-and-how-to-add-it</link>
+      <guid isPermaLink="true">https://rankforgetool.com/blog/what-is-hreflang-and-how-to-add-it</guid>
+      <description>Hreflang tags tell Google which language version to show each visitor. Learn the format, x-default, and the mistakes that break them, with examples.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>How to Compress Images for the Web Without Ruining Them</title>
       <link>https://rankforgetool.com/blog/how-to-compress-images-for-web</link>
