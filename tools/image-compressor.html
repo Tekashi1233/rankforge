@@ -46,6 +46,8 @@
 </table>
 <p>WebP gives you the smallest files for photos and it keeps transparency, which is why it is the default here. JPEG is the safe fallback for photos when a platform refuses WebP. PNG is lossless, so it suits logos, icons and screenshots, but a PNG photo is often bigger than the JPEG you started with. The tool warns you when the compressed file comes out larger than the original, because that happens more often than people expect.</p>
 
+<h2>A worked example: one photo, three settings</h2>
+<p>Take a phone photo that starts at 3.2 MB and 4032 pixels wide, meant for a blog post that displays images at 1200 pixels. Resizing it to 1200 pixels wide alone usually removes most of the weight, because you are throwing away pixels no visitor would ever see. Compressing the resized copy as a JPEG at quality 80 might bring it to roughly 180 KB &mdash; about 94% smaller than the original &mdash; with no visible difference at display size. Dropping quality to 50 could halve that again to around 90 KB, but flat areas like sky start to show banding. The lesson the numbers teach: resize first, then compress, and stop at the quality where you can no longer see the difference side by side.</p>
 <h2>Common mistakes to avoid</h2>
 <ul>
 <li>Uploading a 4000-pixel phone photo and letting the page shrink it with CSS. The visitor still downloads all 4000 pixels.</li>

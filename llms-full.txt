@@ -377,6 +377,10 @@ Image Weak alt text Good alt text Dog on a rug image Golden retriever puppy sitt
 
 Notice what the good versions have in common: they name the subject, they add one useful detail, and they stay short. The chart example reads the point of the chart, not the chart type. The logo example says where the link goes, because a logo in a header is usually a link home. The button example says what happens when you click it, because that is what a screen reader user needs to decide.
 
+## A worked example: fixing three alt texts
+
+Say a bakery page has three images. The first is a photo of a sourdough loaf with the alt text “image123.jpg” — the checker flags it because a file name tells a screen reader user nothing. Rewritten as “Sourdough loaf with a scored crust on a wooden board”, it describes what a sighted visitor sees in nine words. The second image is a decorative swirl divider; here the right answer is an empty alt attribute, so assistive technology skips it instead of announcing pointless decoration. The third is the bakery logo linking home, where “Crumb & Craft Bakery — home” beats “logo”, because it names the destination. Three images, three different jobs: describe, skip, and label the link.
+
 ## Common mistakes to avoid
 
 - Leaving alt text blank on a picture that carries meaning. A blank alt tells a screen reader to skip the image entirely, which is right for a decorative divider and wrong for a product photo.
@@ -1293,6 +1297,10 @@ Use Max width Format Quality Blog post image 1200 WebP 75 to 85 Full-width hero 
 
 WebP gives you the smallest files for photos and it keeps transparency, which is why it is the default here. JPEG is the safe fallback for photos when a platform refuses WebP. PNG is lossless, so it suits logos, icons and screenshots, but a PNG photo is often bigger than the JPEG you started with. The tool warns you when the compressed file comes out larger than the original, because that happens more often than people expect.
 
+## A worked example: one photo, three settings
+
+Take a phone photo that starts at 3.2 MB and 4032 pixels wide, meant for a blog post that displays images at 1200 pixels. Resizing it to 1200 pixels wide alone usually removes most of the weight, because you are throwing away pixels no visitor would ever see. Compressing the resized copy as a JPEG at quality 80 might bring it to roughly 180 KB — about 94% smaller than the original — with no visible difference at display size. Dropping quality to 50 could halve that again to around 90 KB, but flat areas like sky start to show banding. The lesson the numbers teach: resize first, then compress, and stop at the quality where you can no longer see the difference side by side.
+
 ## Common mistakes to avoid
 
 - Uploading a 4000-pixel phone photo and letting the page shrink it with CSS. The visitor still downloads all 4000 pixels.
@@ -1413,6 +1421,18 @@ Some pages will always show a high density for one word, and that is not a probl
 
 Start with the sentences that feel worst, usually the ones where the keyword appears twice. Replace the second mention with a pronoun or a synonym and read the sentence again. Next, look at your headings. If three headings all start with the same keyword, rewrite one or two so they lead with the benefit instead, for example "What installation costs" instead of "Solar panel installation costs". Then check the introduction and conclusion, the two places writers tend to repeat the keyword most. One natural mention in each is enough. Finally, run the text through the checker again. You are aiming for a table where the top terms match your topic and the percentages fall as you go down the list, not a table where one row towers over the rest.
 
+## Common keyword density mistakes
+
+- Chasing a target percentage. There is no density number Google rewards. Writing to hit 2% usually produces stiff, repetitive text that reads worse and ranks no better.
+
+- Repeating the exact phrase everywhere. Ten uses of “cheap running shoes” and none of “budget trainers” or “affordable sneakers” looks unnatural to readers and to search engines, which understand synonyms.
+
+- Checking the whole page including menus. Navigation, footers, and related-post lists inflate some words. Judge density on your article text, not the boilerplate around it.
+
+- Fixing density by deleting meaning. If a sentence needs the keyword to make sense, keep it. Rewrite the sentences where the phrase was forced in, not the ones where it belongs.
+
+- Ignoring two-word phrases. A healthy single-word table can still hide one phrase repeated in every heading. Check the phrase results before you call the page done.
+
 ## Frequently asked questions
 
 What is a good keyword density?
@@ -1517,7 +1537,7 @@ It is still an emerging convention, but many sites and GEO tools already look fo
 
 - Combine it with a well-structured site, good robots.txt rules for AI crawlers, and clear content.
 
-## What a finished llms.txt file looks like
+## Example: what a finished llms.txt file looks like
 
 Here is an example for a small baking blog, generated with the options above:
 
@@ -1909,6 +1929,10 @@ The preview is the first thing people see when your link is shared, and it decid
 Platform Preview style What to watch Facebook Large image on top, title and description below Image at least 1200 × 630, title under 90 characters X Large image card, title and description below twitter:card set to summary_large_image for the big card LinkedIn Large image on top, title and description below Image at least 1200 × 627, description under 200 characters WhatsApp Small square thumbnail on the left, title and description on the right Image at least 300 × 200, title short enough for two lines
 
 WhatsApp is the odd one out. The other three show your image large, so a wide 1200 × 630 picture works well. WhatsApp crops it down to a small square thumbnail beside the text, so a picture with the important detail in the middle survives and a picture with text near the edges does not. The title gets about two lines and the description about two lines, so long titles and long descriptions get cut off where it matters most.
+
+## A worked example: one post, checked before sharing
+
+Imagine a guide titled “How to Compress Images for the Web Without Losing Quality: A Complete Step-by-Step Walkthrough for Beginners”. Pasted into the checker, the preview shows the title cut off after roughly two lines, so the words that explain the benefit never appear in the share card. Shortening the Open Graph title to “Compress Images Without Losing Quality” keeps the whole promise visible. The same check catches the image: a 1200×630 card with the headline text centred survives every platform crop, while a tall 800×1200 image gets its top and bottom sliced off. Two minutes in the preview saves a shared link that looks broken everywhere it lands.
 
 ## Common mistakes to avoid
 
@@ -3015,6 +3039,10 @@ UTM values are case-sensitive in Analytics. Facebook and facebook show up as two
 Rule Do this Not this Case facebook Facebook , FACEBOOK Spaces spring-sale spring sale Consistency newsletter every time newsletter one week, mail the next Length weekly-tips weekly-tips-issue-42-november-2026-final-v2
 
 Write your names down somewhere, even a plain text file. When a second person on your team starts tagging links, a shared list of names is the only thing that stops your reports splitting into three spellings of the same campaign. Short names help too. A campaign name only needs to be clear enough that you recognise it in a report six months later.
+
+## A worked example: tagging a newsletter link
+
+Say your March newsletter promotes a spring sale landing page. You enter the page URL, set the source to newsletter , the medium to email , and the campaign to spring-sale-2026 . The builder produces a link ending in ?utm_source=newsletter&utm_medium=email&utm_campaign=spring-sale-2026 . When the same sale is posted on Instagram, you build a second link with source instagram and medium social but keep the campaign name identical. In your analytics report the two visits now sit under one campaign with two sources, so you can see exactly how many sales the email drove versus the post — instead of both hiding inside untagged “direct” traffic.
 
 ## Common mistakes to avoid
 
