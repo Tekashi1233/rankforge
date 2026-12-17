@@ -994,7 +994,7 @@ Meta Tag Generator · Readability Score Checker · AI Readiness Checker
 
 URL: https://rankforgetool.com/tools/headline-analyzer
 
-Check any blog title or headline for length, word balance and power words, and get concrete suggestions to make it more clickable. Free, in your browser, no sign-up.
+Check any blog title or headline for length, word balance and power words, with concrete suggestions to make it more clickable. Free, no sign-up.
 
 # Free Headline Analyzer and Blog Title Checker
 
@@ -2129,7 +2129,7 @@ Meta Tag Generator · Word & Character Counter · Slug Generator · Robots.txt G
 
 URL: https://rankforgetool.com/tools/readability-score-checker
 
-Run a free Flesch Reading Ease test on any text. Get the Flesch-Kincaid grade level, average sentence length and a plain-English verdict on whether your writing is easy to read. No sign-up.
+Free Flesch Reading Ease test: get your score, Flesch-Kincaid grade level and a plain-English verdict on how easy your writing is to read. No sign-up.
 
 # Flesch Reading Ease Test and Readability Checker
 
@@ -4689,6 +4689,8 @@ Review important pages every few months. Fix outdated facts, add new sections, a
 
 - Fast, mobile-friendly layout
 
+Keep reading: how many words a blog post should be and how to compress images for the web .
+
 ## Frequently asked questions
 
 What is on-page SEO?
@@ -5215,6 +5217,8 @@ For a whole-site view, use the Page indexing report and look for "Duplicate, Goo
 
 A correct canonical is one of the cheapest technical fixes in SEO: one line in the head, and every signal your page earns lands in the same place.
 
+Keep reading: what hreflang is and how to add it and what UTM parameters are .
+
 ## Frequently asked questions
 
 ### Can a page have more than one canonical tag?
@@ -5511,6 +5515,8 @@ Most pages that never get cited fail in the same few ways:
 - Chasing mentions instead of readers. Pages written to impress a machine usually read badly to people. Write for the reader first; the citation follows.
 
 Fix these before you worry about anything more advanced. Most small sites lose citations to these basic mistakes, not to a lack of special tools or tricks.
+
+Keep reading: what llms.txt is and whether to add one and how to optimize content for GEO .
 
 ## Frequently asked questions
 
@@ -6921,6 +6927,8 @@ Expect weeks to months, not days. A new page must be discovered, indexed, and th
 - Make sure crawlers can reach the page with a sitemap and a correct robots.txt, which our Robots.txt Generator can create.
 
 - Review your text with the Keyword Density Checker and improve it over time.
+
+Keep reading: what keyword density is and what a readability score is .
 
 ## Frequently asked questions
 
