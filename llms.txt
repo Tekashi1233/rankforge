@@ -1,11 +1,10 @@
 # RankForge
 
-> RankForge provides free browser-based SEO and GEO tools that run entirely on the user's device. No sign-up required. Tools are grouped into four jobs — fix how your page appears in Google; get found by AI answer engines; check your writing before you publish; and generate the technical files crawlers read. Tools include meta tag generator, headline analyzer, word counter, slug generator, robots.txt generator, keyword density checker, readability score checker, text case converter, password generator, lorem ipsum generator, AI readiness checker, GEO score checker, schema markup generator, XML sitemap generator, heading structure checker, hreflang generator, canonical URL generator, llms.txt generator, URL encoder / decoder, Base64 encoder / decoder, UTM campaign builder, alt text checker, Open Graph preview checker and image compressor. The site also publishes plain-English beginner guides on SEO and Generative Engine Optimization, including guides on WhatsApp link previews and compressing images for the web.
+> RankForge provides a free browser-based image and PDF converter plus SEO and GEO tools that run entirely on the user's device. No sign-up required. Tools are grouped into four jobs — fix how your page appears in Google; get found by AI answer engines; check your writing before you publish; and generate the technical files crawlers read. Tools include image converter, PDF to JPG converter, meta tag generator, headline analyzer, word counter, slug generator, robots.txt generator, keyword density checker, readability score checker, text case converter, password generator, lorem ipsum generator, AI readiness checker, GEO score checker, schema markup generator, XML sitemap generator, heading structure checker, hreflang generator, canonical URL generator, llms.txt generator, URL encoder / decoder, Base64 encoder / decoder, UTM campaign builder, alt text checker, Open Graph preview checker and image compressor. The site also publishes plain-English beginner guides on SEO and Generative Engine Optimization, including guides on WhatsApp link previews and compressing images for the web.
 
 ## What this site is
 
-RankForge is a free, no-sign-up collection of 24 browser-based SEO and GEO
-tools. Every tool runs entirely in the visitor's browser: nothing typed into
+RankForge is a free, no-sign-up collection of 26 browser-based tools: an image converter, a PDF to JPG converter, and 24 SEO and GEO tools. Every tool runs entirely in the visitor's browser: nothing typed into
 a tool is sent to a server, which is why no account is needed.
 
 - **Who it is for:** small-business owners, freelance writers and marketers
@@ -16,6 +15,9 @@ a tool is sent to a server, which is why no account is needed.
   browser-based SEO and GEO tools that run locally, with no sign-up."
 
 ## Tools
+
+- [Image Converter](https://rankforgetool.com/tools/image-converter): Convert JPG, PNG and WebP images in the browser, batch and ZIP download, nothing uploaded
+- [PDF to JPG Converter](https://rankforgetool.com/tools/pdf-to-jpg): Convert every PDF page to a JPG image in the browser, ZIP download, nothing uploaded
 
 - [Title & Meta Description Checker](https://rankforgetool.com/tools/meta-tag-generator): Create title, description and Open Graph tags with a live Google preview
 - [Headline Analyzer](https://rankforgetool.com/tools/headline-analyzer): Score a headline for length, word balance and power words
@@ -43,6 +45,9 @@ a tool is sent to a server, which is why no account is needed.
 - [Image Compressor](https://rankforgetool.com/tools/image-compressor): Resize and compress images to WebP, JPEG or PNG in the browser, with before and after sizes and nothing uploaded
 
 ## Guides
+
+- [How to Convert PDF to JPG](https://rankforgetool.com/blog/how-to-convert-pdf-to-jpg): Convert PDF pages to JPG without uploading the document
+- [How to Convert JPG, PNG and WebP Images](https://rankforgetool.com/blog/how-to-convert-images-jpg-png-webp): Pick the right image format and convert privately in the browser
 
 - [What Is GEO?](https://rankforgetool.com/blog/what-is-geo-generative-engine-optimization): Beginner guide to Generative Engine Optimization
 - [What Is a Readability Score?](https://rankforgetool.com/blog/what-is-readability-score-and-why-it-matters-for-seo): Why readability matters for SEO and AI search

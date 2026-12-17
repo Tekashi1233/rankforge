@@ -6,21 +6,51 @@
 
 ---
 
-## Free SEO Tools That Run in Your Browser, No Signup
+## Free Image & PDF Converter, No Upload | RankForge
 
 URL: https://rankforgetool.com/
 
-Free, no-signup SEO and writing tools that run entirely in your browser. Meta tags, sitemaps, schema, GEO score, readability and more.
+Convert images and PDF pages to JPG, PNG or WebP free in your browser — nothing uploaded. Plus 24 free SEO tools, no sign-up required.
 
-# Free SEO tools that run in your browser
+Free converter — no upload, no sign-up
 
-RankForge is a free collection of 24 SEO and GEO tools that run entirely in your browser. No account, no upload, no cost: meta tags, sitemaps, schema, GEO scores, readability and more — what you type never leaves your device.
+# Convert images and PDFs in your browser
 
-Browse all tools Read the guides
+RankForge's main tool converts JPG, PNG and WebP images and turns PDF pages into JPGs, entirely on your device. Your files are never uploaded. Below it you will find 24 more free SEO and GEO tools, all running the same private way.
+
+Image Converter PDF to JPG
+
+Drop images here
+
+JPG, PNG, WebP, GIF or BMP. Convert one image or a whole batch.
+
+Convert to JPG — photos, works everywhere PNG — logos, transparency, screenshots WebP — smallest files for websites
+
+Quality: 90
+
+Convert images Download all as ZIP
+
+Pick images above, choose a format, then press Convert. Quality applies to JPG and WebP; PNG is lossless.
+
+Drop a PDF here
+
+Every page becomes a JPG image you can download on its own or as one ZIP.
+
+Page size / sharpness Standard (1x) — smallest files Large (1.5x) Sharp (2x) — best for most uses Extra sharp (3x) — print and zoom
+
+JPG quality: 90
+
+Convert PDF to JPG Download all pages as ZIP
+
+Pick a PDF above, then press Convert. Password-protected PDFs cannot be converted until the password is removed.
+
+Private by design: your files are converted in your browser and are never uploaded to RankForge or stored anywhere. Close the tab and they are gone.
+
+Prefer a dedicated page? Image Converter · PDF to JPG Converter · Image guide · PDF guide
 
 ## Why RankForge
 
-Most SEO tools ask you to sign up, connect your site, or pay before they tell you anything useful. RankForge works the other way around. Every tool on this page runs in your browser, on your device, the moment you open it. You paste your text or your URL, you get the answer, and nothing you typed is sent anywhere. That is the whole deal: free tools, no account, no uploads.
+Most SEO tools ask you to sign up, connect your site, or pay before they tell you anything useful. RankForge works the other way around. The converter above and every tool on this page run in your browser, on your device, the moment you open it. You paste your text or your URL, you get the answer, and nothing you typed is sent anywhere. That is the whole deal: free tools, no account, no uploads.
 
 The tools cover the jobs that come up again and again when you publish a page. You can check a title tag and meta description with a live Google preview, build a sitemap or a robots.txt file, add valid schema markup, and see how your headings are ordered. You can also check how your content reads to the new answer engines: the GEO Score Checker grades a page for AI search, and the AI Readiness Checker shows where a page is thin on the facts and structure those systems look for.
 
@@ -32,9 +62,13 @@ RankForge grows by one tool and one guide every week. Each new tool handles a sm
 
 The site is built for anyone who publishes pages and wants them found: bloggers working on their next post, students learning how search works, small business owners looking after their own site, and anyone who wants a straight answer from a tool instead of a sales pitch. You do not need an SEO background to use it. Open a tool, paste your text or URL, and read the result. If a result does not make sense, the guide behind it explains what the check means and what to fix first.
 
-## Start with the job you need to do
+## All tools
 
-Twenty-four free tools, grouped by the problem in front of you. All of them run in your browser.
+The converter plus twenty-four free SEO and GEO tools, grouped by the problem in front of you. All of them run in your browser.
+
+### Convert files
+
+Image Converter Convert JPG, PNG and WebP images, one or in a batch, without uploading PDF to JPG Converter Turn every PDF page into a JPG image, ZIP download included Image Compressor Resize and compress images for faster pages
 
 ### Fix how your page shows in Google
 
@@ -52,13 +86,13 @@ Readability Checker Flesch Reading Ease and grade level for any text Keyword Den
 
 Open Graph Preview Checker See your share card on Facebook, X, LinkedIn and WhatsApp Image Compressor Resize and convert to WebP without uploading anything UTM Campaign Builder Tagged links that show what sent each visitor Word & Character Counter Words, characters, sentences and reading time URL Slug Generator Clean, keyword-friendly URL slugs from any title Hreflang Tag Generator Correct hreflang tags for multilingual pages Text Case Converter Upper, lower, title and sentence case in one click Lorem Ipsum Generator Placeholder text with the word count you need URL Encoder / Decoder Percent-encode URLs and query strings Base64 Encoder / Decoder Convert text to and from Base64, including URL-safe Password Generator Strong random passwords, made in your browser
 
-See all 24 tools, grouped by task →
+See all 26 tools, grouped by task →
 
 ## Recent guides
 
 Plain-English SEO and GEO articles.
 
-What Is Schema Markup and How to Add It for SEO and GEO Copy-paste JSON-LD templates for Article, Organization and FAQ schema What Is a Canonical URL and How to Set One Stop duplicate URLs splitting your rankings — set clean canonical tags What Is a Robots.txt File? How to Create One Control what search engines and AI crawlers can access on your site Open Graph Protocol: Why Your Content Looks Broken on Social Media Fix missing images and wrong titles when your pages are shared
+How to Convert PDF to JPG Every page as an image, without uploading your document How to Convert JPG, PNG and WebP Images Pick the right format, and know when converting is the wrong move What Is Schema Markup and How to Add It for SEO and GEO Copy-paste JSON-LD templates for Article, Organization and FAQ schema What Is a Canonical URL and How to Set One Stop duplicate URLs splitting your rankings — set clean canonical tags What Is a Robots.txt File? How to Create One Control what search engines and AI crawlers can access on your site Open Graph Protocol: Why Your Content Looks Broken on Social Media Fix missing images and wrong titles when your pages are shared
 
 All guides →
 
@@ -130,6 +164,12 @@ Browse free RankForge browser tools for SEO, including hreflang tags, schema mar
 
 Every tool runs in your browser, so what you type is never sent to our server. No account needed. Grouped by the job you are trying to do.
 
+## Convert files
+
+RankForge's main tools: convert images and PDF pages in your browser, with nothing uploaded.
+
+Image Converter Convert JPG, PNG and WebP images, one or in a batch PDF to JPG Converter Turn every PDF page into a JPG image, ZIP included Image Compressor Resize and compress images to WebP without uploading them
+
 ## Meta tags & titles
 
 Check and build the tags that decide how your page appears in Google, and when it is shared.
@@ -166,7 +206,7 @@ Practical, plain-English guides on SEO, GEO, schema, sitemaps, readability, keyw
 
 Plain-English guides on SEO, GEO and the tools that support them.
 
-What Is Hreflang and How to Add It Return tags, x-default and the code mistakes that make Google ignore the whole set 14 Dec 2026 · By Abdullah · Guide How to Compress Images for the Web Resize first, then WebP at quality 80: shrink phone photos without ruining them 12 Dec 2026 · By Abdullah · Guide Why WhatsApp Shows the Wrong Preview WhatsApp caches previews hard and has no debugger: why it sticks, and how to force a fresh one 5 Dec 2026 · By Abdullah · Guide How to Write Alt Text That Helps SEO and Accessibility Short descriptions that tell screen readers and Google what your images show 28 Nov 2026 · By Abdullah · Guide What Are UTM Parameters and How to Use Them Tagged links that show which post, ad or email sent each visitor 21 Nov 2026 · By Abdullah · Guide Where Base64 Shows Up and What It Does Base64 hides in email, logins and data URLs: what it does and what it cannot do 15 Nov 2026 · By Abdullah · Guide When URLs Need Encoding (and When They Don't) Spaces, Arabic text and & inside a value break links quietly: how to fix them 13 Nov 2026 · By Abdullah · Guide What Is a Canonical URL and How to Set One How canonical tags stop duplicate-content problems and how to add one 12 Nov 2026 · By Abdullah · Guide How to Write Headlines That Get Clicks What makes a headline clear and specific, and how to test yours 6 Nov 2026 · By Abdullah · Guide How to Optimize Content for GEO Success in 2027 Practical steps to make your content ready for AI answer engines 4 Nov 2026 · By Abdullah · Guide What Is GEO? Generative Engine Optimization Explained Beginner guide to GEO and how it differs from traditional SEO 31 Oct 2026 · By Abdullah · Guide What Is Schema Markup and How to Add It Why schema matters for Google and AI systems, and how to add JSON-LD 2 Nov 2026 · By Abdullah · Guide What Is an XML Sitemap and How to Create One Why sitemaps still matter and how to build and submit one 3 Nov 2026 · By Abdullah · Guide What Is an llms.txt File and Should You Add One? How llms.txt differs from robots.txt and when it helps GEO 2 Nov 2026 · By Abdullah · Guide How LLMs and Answer Engines Read Webpages Differences between traditional crawlers and modern AI systems 2 Nov 2026 · By Abdullah · Guide Open Graph Protocol: Why Content Looks Broken on Social Fix missing og:title, description and image tags 2 Nov 2026 · By Abdullah · Guide What Is SEO and How Does It Work in 2026? Crawl, index, rank — and a simple plan you can start this week 1 Oct 2026 · By Abdullah · Guide On-Page SEO Checklist for Beginners Practical checklist you can work through page by page 1 Oct 2026 · By Abdullah · Guide How to Do Keyword Research for Free Find useful keywords without paid tools 1 Oct 2026 · By Abdullah · Guide What Is Keyword Density? Why there is no perfect percentage and how to place keywords naturally 1 Oct 2026 · By Abdullah · Guide What Is a Readability Score? Flesch Reading Ease and why clear writing helps SEO and AI 31 Oct 2026 · By Abdullah · Guide How Long Should a Meta Description Be? Recommended length and tips for better click-through rates 1 Oct 2026 · By Abdullah · Guide How Many Words Should a Blog Post Be? Word count guidelines that actually help readers and search engines 1 Oct 2026 · By Abdullah · Guide How to Write SEO-Friendly URL Slugs Clean, readable slugs that support rankings and sharing 1 Oct 2026 · By Abdullah · Guide Title Case vs Sentence Case for Headlines Which style to use and when 1 Oct 2026 · By Abdullah · Guide What Is a Robots.txt File? Rules, common examples and mistakes to avoid 1 Oct 2026 · By Abdullah · Guide What Is Lorem Ipsum? When placeholder text helps and when it hurts 1 Oct 2026 · By Abdullah · Guide How to Create a Strong Password Practical tips for passwords that stay hard to guess 1 Oct 2026 · By Abdullah · Guide What Is Heading Structure and How to Check It Why H1–H6 order matters for readers, SEO and AI systems 5 Nov 2026 · By Abdullah · Guide
+How to Convert PDF to JPG Every page as an image, without uploading your document 18 Dec 2026 · By Abdullah · Guide How to Convert JPG, PNG and WebP Images Pick the right format, and know when converting is the wrong move 18 Dec 2026 · By Abdullah · Guide What Is Hreflang and How to Add It Return tags, x-default and the code mistakes that make Google ignore the whole set 14 Dec 2026 · By Abdullah · Guide How to Compress Images for the Web Resize first, then WebP at quality 80: shrink phone photos without ruining them 12 Dec 2026 · By Abdullah · Guide Why WhatsApp Shows the Wrong Preview WhatsApp caches previews hard and has no debugger: why it sticks, and how to force a fresh one 5 Dec 2026 · By Abdullah · Guide How to Write Alt Text That Helps SEO and Accessibility Short descriptions that tell screen readers and Google what your images show 28 Nov 2026 · By Abdullah · Guide What Are UTM Parameters and How to Use Them Tagged links that show which post, ad or email sent each visitor 21 Nov 2026 · By Abdullah · Guide Where Base64 Shows Up and What It Does Base64 hides in email, logins and data URLs: what it does and what it cannot do 15 Nov 2026 · By Abdullah · Guide When URLs Need Encoding (and When They Don't) Spaces, Arabic text and & inside a value break links quietly: how to fix them 13 Nov 2026 · By Abdullah · Guide What Is a Canonical URL and How to Set One How canonical tags stop duplicate-content problems and how to add one 12 Nov 2026 · By Abdullah · Guide How to Write Headlines That Get Clicks What makes a headline clear and specific, and how to test yours 6 Nov 2026 · By Abdullah · Guide How to Optimize Content for GEO Success in 2027 Practical steps to make your content ready for AI answer engines 4 Nov 2026 · By Abdullah · Guide What Is GEO? Generative Engine Optimization Explained Beginner guide to GEO and how it differs from traditional SEO 31 Oct 2026 · By Abdullah · Guide What Is Schema Markup and How to Add It Why schema matters for Google and AI systems, and how to add JSON-LD 2 Nov 2026 · By Abdullah · Guide What Is an XML Sitemap and How to Create One Why sitemaps still matter and how to build and submit one 3 Nov 2026 · By Abdullah · Guide What Is an llms.txt File and Should You Add One? How llms.txt differs from robots.txt and when it helps GEO 2 Nov 2026 · By Abdullah · Guide How LLMs and Answer Engines Read Webpages Differences between traditional crawlers and modern AI systems 2 Nov 2026 · By Abdullah · Guide Open Graph Protocol: Why Content Looks Broken on Social Fix missing og:title, description and image tags 2 Nov 2026 · By Abdullah · Guide What Is SEO and How Does It Work in 2026? Crawl, index, rank — and a simple plan you can start this week 1 Oct 2026 · By Abdullah · Guide On-Page SEO Checklist for Beginners Practical checklist you can work through page by page 1 Oct 2026 · By Abdullah · Guide How to Do Keyword Research for Free Find useful keywords without paid tools 1 Oct 2026 · By Abdullah · Guide What Is Keyword Density? Why there is no perfect percentage and how to place keywords naturally 1 Oct 2026 · By Abdullah · Guide What Is a Readability Score? Flesch Reading Ease and why clear writing helps SEO and AI 31 Oct 2026 · By Abdullah · Guide How Long Should a Meta Description Be? Recommended length and tips for better click-through rates 1 Oct 2026 · By Abdullah · Guide How Many Words Should a Blog Post Be? Word count guidelines that actually help readers and search engines 1 Oct 2026 · By Abdullah · Guide How to Write SEO-Friendly URL Slugs Clean, readable slugs that support rankings and sharing 1 Oct 2026 · By Abdullah · Guide Title Case vs Sentence Case for Headlines Which style to use and when 1 Oct 2026 · By Abdullah · Guide What Is a Robots.txt File? Rules, common examples and mistakes to avoid 1 Oct 2026 · By Abdullah · Guide What Is Lorem Ipsum? When placeholder text helps and when it hurts 1 Oct 2026 · By Abdullah · Guide How to Create a Strong Password Practical tips for passwords that stay hard to guess 1 Oct 2026 · By Abdullah · Guide What Is Heading Structure and How to Check It Why H1–H6 order matters for readers, SEO and AI systems 5 Nov 2026 · By Abdullah · Guide
 
 ---
 
@@ -1357,6 +1397,112 @@ Alt Text Checker · Open Graph Preview Checker · Meta Tag Generator
 
 ---
 
+## Image Converter: JPG, PNG & WebP Free Online
+
+URL: https://rankforgetool.com/tools/image-converter
+
+Convert JPG, PNG and WebP images free in your browser, one at a time or in a batch. Nothing is uploaded, no sign-up, and downloads are instant.
+
+# Image Converter
+
+Convert JPG, PNG and WebP images without uploading them anywhere. Drop one picture or a whole batch, pick the format you need, and download — everything happens in your browser.
+
+Image Converter PDF to JPG
+
+Drop images here
+
+JPG, PNG, WebP, GIF or BMP. Convert one image or a whole batch.
+
+Convert to JPG — photos, works everywhere PNG — logos, transparency, screenshots WebP — smallest files for websites
+
+Quality: 90
+
+Convert images Download all as ZIP
+
+Pick images above, choose a format, then press Convert. Quality applies to JPG and WebP; PNG is lossless.
+
+Drop a PDF here
+
+Every page becomes a JPG image you can download on its own or as one ZIP.
+
+Page size / sharpness Standard (1x) — smallest files Large (1.5x) Sharp (2x) — best for most uses Extra sharp (3x) — print and zoom
+
+JPG quality: 90
+
+Convert PDF to JPG Download all pages as ZIP
+
+Pick a PDF above, then press Convert. Password-protected PDFs cannot be converted until the password is removed.
+
+Private by design: your files are converted in your browser and are never uploaded to RankForge or stored anywhere. Close the tab and they are gone.
+
+## How to use this image converter
+
+Drop one image into the box, or drop a whole batch at once. Choose the format you need — JPG for photos that have to open everywhere, PNG for logos and screenshots that need transparency or crisp edges, WebP when the picture is going on a website and file size matters — then press Convert. Each result appears as a card with a preview, the pixel dimensions, and the size before and after, so you can judge the trade-off before you download. With more than one image you also get a single ZIP containing every converted file, which saves a lot of clicking when you are working through a folder of product photos or screenshots.
+
+The quality slider applies to JPG and WebP. It controls how much detail the encoder is allowed to throw away to make the file smaller. PNG ignores it, because PNG is lossless: every pixel is stored exactly, which is why a PNG photo is often several times heavier than the same picture as a JPG. The converter keeps the original dimensions. If you also need the picture smaller in pixels — say, a 4032-pixel phone photo that will only ever be shown at 1200 pixels wide — run it through the Image Compressor afterwards, or before. Converting changes the format; compressing changes the weight. They are different jobs and this page does the first one properly.
+
+## Example: a PNG screenshot that has to become a JPG
+
+Say a colleague sends you a screenshot saved as a PNG. It is 1920 by 1080 pixels and weighs 2.4 MB, and the form you have to upload it to only accepts JPG files under 1 MB. Drop it in, leave the format on JPG and the quality on 90, and convert. A typical screenshot like that lands somewhere around 250 to 400 KB as a JPG — roughly an 85 percent reduction — because JPG is very good at the flat colours and gradients screenshots are full of. The text stays readable at quality 90. If the result still looks soft around small letters, raise the quality to 95 and convert again from the original PNG, not from the JPG you just made. Going the other way works too: a 180 KB JPG logo with a white background converted to PNG might come out at 600 KB, which looks like a bad deal until you remember the PNG can sit on any background colour without a white box around it, provided the original actually had transparency.
+
+## Which format should you pick?
+
+Situation Pick Why Photo for email, forms, or older software JPG Opens everywhere, small files Logo, icon, or image with transparency PNG or WebP JPG cannot store transparency Screenshot with small text PNG Lossless, letters stay sharp Photo on your own website WebP Usually 25 to 35 percent smaller than JPG Image someone else must edit later PNG No quality lost in the conversion
+
+## Common mistakes
+
+- Converting a JPG to PNG to "improve the quality". The detail JPG threw away is gone; the PNG is just a bigger copy of the same picture.
+
+- Converting the same file back and forth. Every JPG or WebP save loses a little more detail, so always start from the original.
+
+- Picking JPG for a logo with transparency. Clear areas are filled with white, and the logo gains a white box on coloured backgrounds.
+
+- Expecting an animated GIF to stay animated. The converter takes a still frame, so keep the original if the movement matters.
+
+- Renaming a file from .png to .jpg instead of converting it. The contents do not change, and strict upload forms reject it.
+
+One more thing worth knowing: because the image is redrawn from its pixels, camera metadata such as GPS location and device model does not carry into the converted file. For photos you publish, that is a privacy bonus. For photos you archive, keep the original.
+
+## Frequently asked questions
+
+Is my image uploaded to a server?
+
+No. Conversion happens entirely in your browser using a canvas. Nothing is sent to RankForge or stored anywhere, and there is no account or file size limit.
+
+Can I convert several images at once?
+
+Yes. Drop a batch of images, convert them together, then download each file on its own or all of them as one ZIP.
+
+What is the difference between JPG, PNG and WebP?
+
+JPG is small and opens everywhere but has no transparency. PNG is lossless and keeps transparency, which suits logos and screenshots, but photos get heavy. WebP is usually the smallest of the three and keeps transparency, which makes it the best default for websites.
+
+Why did my PNG come out bigger than the JPG I started with?
+
+PNG stores every pixel exactly, while JPG throws away detail your eye barely notices. Converting a photo to PNG almost always makes it heavier without making it look better.
+
+Does converting reduce quality?
+
+Converting to PNG loses nothing. Converting to JPG or WebP discards some detail, controlled by the quality slider; at 90 the difference is hard to see. Converting back cannot restore detail that was already lost.
+
+Which formats can I convert from?
+
+JPG, PNG, WebP, GIF and BMP work in all modern browsers, and formats such as AVIF work where the browser supports them. Animated images convert as a single still frame.
+
+## Read the guide
+
+How to Convert JPG, PNG and WebP Images (and When Not To)
+
+## Related tools
+
+- PDF to JPG Converter
+
+- Image Compressor
+
+- Alt Text Checker
+
+---
+
 ## Keyword Density Checker: Free Keyword Frequency Tool
 
 URL: https://rankforgetool.com/tools/keyword-density-checker
@@ -2122,6 +2268,108 @@ How to Create a Strong Password and Keep It Safe
 ## More free tools
 
 Meta Tag Generator · Word & Character Counter · Slug Generator · Robots.txt Generator · Keyword Density Checker · Text Case Converter · Lorem Ipsum Generator
+
+---
+
+## PDF to JPG Converter: Free, No Upload
+
+URL: https://rankforgetool.com/tools/pdf-to-jpg
+
+Convert PDF pages to JPG images free in your browser. Every page, previews included, ZIP download for multi-page files, and nothing is uploaded.
+
+# PDF to JPG Converter
+
+Turn every page of a PDF into a JPG image, right in your browser. Download pages one by one or all together as a ZIP — your document is never uploaded anywhere.
+
+Image Converter PDF to JPG
+
+Drop images here
+
+JPG, PNG, WebP, GIF or BMP. Convert one image or a whole batch.
+
+Convert to JPG — photos, works everywhere PNG — logos, transparency, screenshots WebP — smallest files for websites
+
+Quality: 90
+
+Convert images Download all as ZIP
+
+Pick images above, choose a format, then press Convert. Quality applies to JPG and WebP; PNG is lossless.
+
+Drop a PDF here
+
+Every page becomes a JPG image you can download on its own or as one ZIP.
+
+Page size / sharpness Standard (1x) — smallest files Large (1.5x) Sharp (2x) — best for most uses Extra sharp (3x) — print and zoom
+
+JPG quality: 90
+
+Convert PDF to JPG Download all pages as ZIP
+
+Pick a PDF above, then press Convert. Password-protected PDFs cannot be converted until the password is removed.
+
+Private by design: your files are converted in your browser and are never uploaded to RankForge or stored anywhere. Close the tab and they are gone.
+
+## How to use this PDF to JPG converter
+
+Drop your PDF into the box and press Convert. The converter reads the document in your browser, draws every page onto a canvas, and saves each page as a JPG image. Every page gets its own preview card and download button, and if the document has more than one page you can take the whole set as a single ZIP instead of clicking through them one by one. That covers the jobs people actually have: one page of a contract for a form that only accepts images, a slide deck turned into pictures for a post, or a scanned certificate that needs to go into a chat thread as a photo.
+
+Two settings control the result. Sharpness sets how large each page is rendered: Standard is fine for reading on a phone, Sharp at 2x is the right default for most uses, and Extra sharp at 3x is for printing or zooming into small print, at the cost of much bigger files. JPG quality works the way it does in any image tool — 90 keeps text clean, lower values shrink the file but can make letters look fuzzy around the edges. If a page will be read rather than just glanced at, keep quality at 90 or above. Text is the first thing JPG compression damages.
+
+## Example: a 6-page PDF turned into images
+
+Take a typical 6-page A4 document — say a rental agreement someone sent you. At the Sharp setting each page renders at about 1190 by 1684 pixels, which is comfortably readable on any screen and prints acceptably. A text-heavy page at quality 90 usually lands between 200 and 450 KB, so the full set is roughly 1.5 to 2.5 MB, and the ZIP keeps all six pages in order with names like rental-agreement-page-1.jpg. Drop to Standard and the same pages come out near 595 by 842 pixels at perhaps 80 to 150 KB each: fine for a quick preview in a message thread, too soft to read a clause. Go up to Extra sharp and each page is about 1785 by 2526 pixels and can pass 1 MB, which only earns its keep if someone will print it or crop into a signature. The numbers make the choice simple: match the setting to what the reader will do with the image, not to the maximum available.
+
+## Common mistakes
+
+- Taking a screenshot of the PDF instead. You get one screen-sized page at a time, with toolbars and uneven cropping. Converting renders the page itself, cleanly, at the size you choose.
+
+- Using Standard sharpness for a document people must read closely. Small print turns to mush; use Sharp or higher for anything with fine text.
+
+- Expecting the JPGs to stay searchable or selectable. A JPG is a picture of the page. If you need the words, keep the PDF as well.
+
+- Converting a password-protected PDF and wondering why it fails. The password has to be removed first; this tool tells you plainly when that is the problem.
+
+- Sharing converted pages of a private document without checking every page. Page 4 might contain the account number you forgot was in there.
+
+Because the document never leaves your device, this is a safer way to convert sensitive PDFs than uploading them to a random website. The trade-off is speed on very long documents: a 200-page PDF will take a while and use a lot of memory, so convert the pages you need by splitting the file first if it is huge.
+
+## Frequently asked questions
+
+Is my PDF uploaded to a server?
+
+No. The PDF is read and rendered entirely in your browser. Nothing is sent to RankForge or stored anywhere, which makes it safe for contracts, certificates and other private documents.
+
+Can I convert every page, or only the first?
+
+Every page is converted. Each page gets its own preview and download button, and multi-page documents can be downloaded as one ZIP with the pages in order.
+
+What sharpness setting should I use?
+
+Sharp (2x) suits most uses and keeps text readable. Standard (1x) makes smaller files for quick previews. Extra sharp (3x) is for printing or zooming into small print.
+
+Why does my PDF fail to convert?
+
+The usual reasons are a password on the document or a damaged file. The converter says which one it hit. Remove the password with the software that created the PDF, then try again.
+
+Will the text in the JPG still be searchable?
+
+No. A JPG is a picture of the page, so the words cannot be searched, selected or copied. Keep the original PDF if you need the text.
+
+Is there a page limit?
+
+There is no set limit, but very long documents take time and memory in the browser. For a document with hundreds of pages, split out the pages you need first.
+
+## Read the guide
+
+How to Convert PDF to JPG (Without Uploading Your Document)
+
+## Related tools
+
+- Image Converter
+
+- Image Compressor
+
+- Open Graph Preview Checker
 
 ---
 
@@ -3854,6 +4102,202 @@ RankForge cites primary documentation rather than other blogs. If a link has mov
 ## Written by Abdullah
 
 Abdullah builds and maintains RankForge, and writes the guides behind each tool. The advice here comes from running the tools on real pages and checking it against Google's own documentation, which is linked under every guide. More about RankForge .
+
+---
+
+## How to Convert JPG, PNG and WebP Images | RankForge
+
+URL: https://rankforgetool.com/blog/how-to-convert-images-jpg-png-webp
+
+Convert JPG, PNG and WebP images free without uploading them. Which format to pick, what quality to use, and when converting is the wrong move.
+
+← Blog · Published December 18, 2026 · By Abdullah
+
+# How to Convert JPG, PNG and WebP Images (and When Not To)
+
+To convert an image between JPG, PNG and WebP, open the RankForge Image Converter , drop the picture in, pick the format you need, and download the result. The conversion happens in your browser, so the image is never uploaded, and you can convert a whole batch at once and take it as a ZIP. That is the whole process. The rest of this guide is about picking the right format, because converting to the wrong one is how a 200 KB photo becomes a 3 MB problem.
+
+## Why format conversion comes up so often
+
+Almost every image job starts with a mismatch. A form accepts JPG but your screenshot saved as PNG. A designer sends a logo as a JPG with a white background and you need it to sit on a coloured banner. Your website would load faster with WebP, but the photos on your phone are JPG. None of these are quality problems. They are format problems, and they have a boring, reliable fix: convert the file properly instead of renaming it and hoping.
+
+Renaming deserves a warning of its own, because people try it constantly. Changing photo.png to photo.jpg does not convert anything. The file still contains PNG data, and any system that checks the actual contents — which most upload forms now do — will reject it or display it broken. A real conversion decodes the picture and re-encodes it in the new format. That is what the converter does, pixel by pixel, on your own device.
+
+## JPG, PNG and WebP in plain English
+
+JPG (also written JPEG) was built for photographs. It throws away detail your eye barely notices, which makes photo files dramatically smaller. The cost is that the loss is permanent, edges around text can look fuzzy, and there is no transparency: clear areas become white. JPG opens on essentially every device and program ever made, which is why forms and older software still ask for it.
+
+PNG was built for graphics. It is lossless, meaning every pixel is stored exactly, and it supports transparency. Logos, icons, diagrams and screenshots with small text stay perfectly sharp as PNG. The cost is size. A photograph saved as PNG can be five to ten times heavier than the same photo as a JPG, with no visible improvement. PNG is the right answer for graphics and the wrong answer for photos.
+
+WebP is the newer format from Google, built for the web. It handles both photos and graphics, supports transparency, and typically produces files 25 to 35 percent smaller than JPG at similar quality. Every modern browser displays it. The catch is outside the browser: some older desktop software, printers and upload forms still refuse WebP, which is why converting WebP back to JPG is one of the most common jobs of all.
+
+## How to convert, step by step
+
+Open the converter on the RankForge homepage or the dedicated Image Converter page — they are the same tool. Drop your images into the box, or click to pick them from your device. You can add one picture or fifty. Choose the output format, set the quality if you are saving JPG or WebP, and press Convert. Each result shows a preview with the dimensions and the size before and after, so nothing is a surprise. Download files individually, or grab the ZIP when you converted a batch.
+
+Quality 90 is a good default for JPG and WebP. At 90, most people cannot tell the result from the original, and the file is far smaller. Drop to 80 when the image is a background or a thumbnail nobody will study. Go to 95 when small text has to survive, like a screenshot of a document. PNG ignores the slider completely, because lossless means lossless.
+
+## Three conversions people actually need
+
+The first is PNG screenshot to JPG for an upload form. A 1920 by 1080 screenshot might start at 2.4 MB as PNG and land near 300 KB as a JPG at quality 90, comfortably under a 1 MB limit, with the text still readable. The second is WebP to JPG for compatibility: you saved an image from a website, it arrived as WebP, and the app you need it in will not open it. Converting to JPG fixes that in seconds. The third is JPG or PNG to WebP for your own website, where every kilobyte counts toward loading speed. A folder of product photos converted to WebP can easily shed a third of its weight, which your visitors feel on mobile data even if they never know why.
+
+## When converting is the wrong move
+
+Converting cannot add quality back. If a JPG looks blocky and rough, converting it to PNG gives you a bigger blocky, rough image. The detail was discarded when the JPG was created, and no format change restores it. The same logic applies to transparency: a JPG logo with a white background converted to PNG still has a white background, because the JPG never stored any clear pixels. Removing a background is a different job from converting a format.
+
+Also keep your originals. Every JPG or WebP save throws away a little more detail, so converting the same file back and forth slowly degrades it, like photocopying a photocopy. Convert from the original each time, and treat converted files as copies for a specific purpose. If the real problem is that the image is simply too heavy for your page, format is only half the answer; resizing matters more, and the guide to compressing images for the web plus the Image Compressor cover that side.
+
+## A note on privacy
+
+Most online converters work by uploading your file to their server, converting it there, and letting you download the result. For a holiday photo that hardly matters. For an ID scan, a contract screenshot, or a client's unreleased product shot, it matters a lot, and you have no way to verify what happens to the file afterwards. The RankForge converter runs entirely in your browser. Your images never leave your device, there is no account, and closing the tab ends the story. As a side benefit, the redraw strips camera metadata such as GPS location from the converted copy.
+
+So the workflow is simple: know which format the destination wants, convert from the original, check the before-and-after sizes, and download. If you are not sure which format to pick, JPG for photos that must open everywhere, PNG for graphics and transparency, WebP for your own website. That rule covers almost every case you will meet.
+
+## A quick decision table
+
+When you are in a hurry, this table settles most cases. A photo headed for an email, a form or older software becomes a JPG. A logo, icon or diagram becomes a PNG, or WebP if it lives on your website. A screenshot with small text stays PNG, unless a form forces JPG, in which case quality 95 protects the letters. A photo for your own site becomes WebP, with a JPG fallback only if your platform demands one. An image someone else must edit later becomes PNG, because they deserve every pixel you started with. And an image with transparency never becomes JPG, full stop, because the clear areas will turn white and the design will break on any background that is not white.
+
+Notice what is not in the table: file size panic. Converting a photo to PNG because it feels more professional, or to JPG at quality 40 because smaller feels faster, both backfire. The right format at a sensible quality beats extremes every time, and the before-and-after sizes in the converter let you verify that with your own files instead of trusting anyone's rule of thumb, including this one.
+
+## Frequently asked questions
+
+How do I convert a PNG to JPG for free?
+
+Open the RankForge Image Converter, drop in the PNG, leave the format on JPG, and press Convert. The JPG downloads straight from your browser; nothing is uploaded and there is no sign-up.
+
+Can I convert many images at once?
+
+Yes. Drop a whole batch into the converter, convert them together, and download them individually or as a single ZIP file.
+
+Does converting JPG to PNG improve quality?
+
+No. JPG compression already discarded some detail, and converting to PNG cannot bring it back. The PNG will just be a larger copy of the same image.
+
+Why is WebP smaller than JPG?
+
+WebP uses newer compression that stores photos and graphics more efficiently, typically 25 to 35 percent smaller than JPG at similar quality, and it also supports transparency.
+
+Is it safe to convert private images online?
+
+With RankForge, yes: conversion happens in your browser and files are never uploaded. With upload-based converters, your file sits on someone else's server, so avoid them for ID scans and private documents.
+
+## Keep reading
+
+- How to Convert PDF to JPG (Without Uploading Your Document)
+
+- How to Compress Images for the Web Without Ruining Them
+
+- How to Write Alt Text That Helps SEO and Accessibility
+
+## Sources and further reading
+
+- MDN — image file type and format guide
+
+- web.dev — serve images in modern formats
+
+- Google Developers — WebP compression study
+
+RankForge cites primary documentation rather than other blogs. If a link has moved, search the title on the publisher's site.
+
+## Written by Abdullah
+
+Abdullah builds and maintains RankForge, and writes the guides behind each tool. The advice here comes from running the tools on real pages and checking it against primary documentation, which is linked under every guide. More about RankForge .
+
+---
+
+## How to Convert PDF to JPG Free | RankForge
+
+URL: https://rankforgetool.com/blog/how-to-convert-pdf-to-jpg
+
+Convert PDF pages to JPG images free without uploading your document. Sharpness and quality settings explained, plus ZIP downloads for every page.
+
+← Blog · Published December 18, 2026 · By Abdullah
+
+# How to Convert PDF to JPG (Without Uploading Your Document)
+
+To convert a PDF to JPG, open the RankForge PDF to JPG Converter , drop the document in, and press Convert. Every page becomes a JPG image with its own preview and download button, and multi-page documents can be downloaded as one ZIP. The conversion runs in your browser, so the PDF is never uploaded — which matters, because the documents people most often need as images are contracts, certificates, ID copies and statements.
+
+## Why people convert PDF pages to images
+
+PDF is a great format for documents and a poor fit for everywhere documents need to go. Upload forms frequently accept only JPG or PNG. Chat apps preview images instantly but make people download PDFs. Social posts, listings and presentations all want pictures. And sometimes you only need one page — the signed page, the page with the table, the certificate itself — without handing over the whole document. Converting pages to JPG solves all of these at once: an image opens anywhere, previews everywhere, and shows exactly the page you chose to share.
+
+The alternative most people reach for first is a screenshot, and it shows. Screenshots capture your screen, not the page: toolbars creep in, edges are uneven, resolution depends on your monitor, and a long document means scrolling and stitching. A proper conversion renders the page itself, cleanly, at a size you control, for every page in one pass.
+
+## How to convert, step by step
+
+Open the converter on the RankForge homepage and switch to the PDF to JPG tab, or go straight to the PDF to JPG page . Drop your PDF into the box. Choose a sharpness setting and JPG quality, then press Convert. Each page appears as a preview card with its dimensions and file size. Download the pages you need individually, or take the ZIP with every page named in order, like agreement-page-1.jpg, agreement-page-2.jpg, and so on.
+
+Sharpness is the setting that matters most. Standard renders each A4 page at roughly 595 by 842 pixels: fine for a quick look in a message thread, too soft for reading small print. Sharp, the default, renders at about 1190 by 1684 pixels, which reads comfortably on any screen and prints acceptably. Extra sharp reaches roughly 1785 by 2526 pixels for printing or cropping into a signature or a table, at the cost of files that can pass 1 MB per page. Match the setting to what the reader will do. Bigger is not automatically better; it is just heavier to send.
+
+Keep JPG quality at 90 unless file size is a real constraint. Text is the first casualty of JPG compression: at low quality, letters develop fuzzy halos that make a document look unprofessional and hard to read. At 90, a text page typically lands between 200 and 450 KB at the Sharp setting, which is small enough for almost any form or inbox.
+
+## What happens to the text
+
+A JPG is a picture of the page. The words in it cannot be searched, selected, copied or read by a screen reader, and links stop being links. That is fine when the goal is to show someone a page, and a real loss when the goal is to work with the content. Keep the original PDF whenever the text itself matters. Think of the JPGs as photographs of the document: perfect for sharing, useless for editing.
+
+The same point applies in reverse to privacy. Because each page becomes a separate image, you can share page 2 without sharing pages 1 and 3 — genuinely useful for documents where only one page is relevant. But check every page you do share. It is easy to convert a full statement and forget the account number sitting at the top of page 4.
+
+## Password-protected and damaged PDFs
+
+If a PDF has a password, the converter cannot open it, and it will tell you so plainly instead of failing silently. That is by design: the password exists to stop exactly this. Open the document in the software that created it, save an unprotected copy if you have the right to, and convert that. Damaged files get a similar clear message. If a PDF will not open anywhere, conversion cannot rescue it; ask the sender for a fresh copy.
+
+Very long documents deserve a word too. There is no page limit, but rendering hundreds of pages in a browser tab takes time and memory, and the ZIP gets heavy. If you only need three pages from a 200-page report, split those pages out first with your PDF reader, then convert the small file. It will be faster and the downloads will be easier to manage.
+
+## Why converting in the browser matters
+
+Most PDF converters online work by uploading your document to their server. For a public flyer, fine. For a signed contract, a passport scan, a bank statement or a medical letter, you are handing a private document to a company you know nothing about, with no way to verify deletion. RankForge converts on your device: the PDF is read by your browser, rendered by your browser, and the JPGs are created by your browser. Nothing is uploaded, stored or logged, and there is no account to create. You can even load the page, disconnect from the internet, and convert offline.
+
+After converting, one more step sometimes helps. If a page image is still too heavy for a form with a strict size limit, run it through the Image Compressor to shrink it further, or use the Image Converter if the destination wants PNG instead of JPG. And if the image is going on a website, the guide to compressing images for the web explains the settings that keep pages fast. Convert, check the previews, download — that is the whole job, done without your document ever leaving your hands.
+
+## Choosing settings for common jobs
+
+For a form that accepts JPG uploads with a size limit, Sharp at quality 90 is the safest start, and Standard is the fallback if a page still comes out too heavy. For sharing a page in a chat thread, Standard is usually enough, because the app will shrink the image for preview anyway. For a presentation slide or a social post, Sharp keeps text crisp on large screens. For printing a page or cropping into a signature, stamp or table, Extra sharp earns its larger files. For archiving a document as images, Sharp at quality 95 balances readability against a folder that does not balloon.
+
+One habit saves repeated work: convert once at a generous setting and keep those JPGs. You can always shrink a sharp image later with the Image Compressor, but you can never sharpen a blurry one. The original PDF remains the master copy; the converted pages are working copies for wherever the document needs to be seen.
+
+## Frequently asked questions
+
+How do I convert a PDF to JPG for free?
+
+Open the RankForge PDF to JPG Converter, drop in the PDF, and press Convert. Every page becomes a downloadable JPG, with a ZIP option for multi-page documents. No sign-up and no upload.
+
+Can I convert only one page of a PDF?
+
+Yes. All pages are converted, but each page has its own download button, so you can take just the page you need and ignore the rest.
+
+What quality setting is best for documents?
+
+Use Sharp sharpness and JPG quality 90 for most documents. That keeps text clean at a reasonable file size. Choose Extra sharp only for printing or zooming into small print.
+
+Why won't my PDF convert?
+
+Usually the document is password-protected or the file is damaged. The converter tells you which. Remove the password first, or get a fresh copy of the file.
+
+Is it safe to convert a private PDF online?
+
+With RankForge the PDF never leaves your device, so contracts and ID documents stay private. Avoid upload-based converters for sensitive files, since your document sits on their server.
+
+## Keep reading
+
+- How to Convert JPG, PNG and WebP Images (and When Not To)
+
+- How to Compress Images for the Web Without Ruining Them
+
+- Open Graph Protocol: Why Your Content Looks Broken on Social Media
+
+## Sources and further reading
+
+- Mozilla PDF.js — the open-source PDF renderer used in Firefox
+
+- MDN — image file type and format guide
+
+- Adobe — what is a PDF file
+
+RankForge cites primary documentation rather than other blogs. If a link has moved, search the title on the publisher's site.
+
+## Written by Abdullah
+
+Abdullah builds and maintains RankForge, and writes the guides behind each tool. The advice here comes from running the tools on real pages and checking it against primary documentation, which is linked under every guide. More about RankForge .
 
 ---
 
