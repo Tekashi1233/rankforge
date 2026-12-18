@@ -1317,9 +1317,9 @@ Compress image Download compressed image
 
 Pick an image above, then press "Compress image". A good starting point for a blog photo is max width 1200, WebP, quality 80.
 
-### Original
+## Original
 
-### Compressed
+## Compressed
 
 ## How to use this image compressor
 
@@ -3765,7 +3765,7 @@ URL: https://rankforgetool.com/blog/how-long-should-a-meta-description-be
 
 The ideal meta description length, how Google shortens snippets, and how to write descriptions that earn clicks, with good and bad examples side by side.
 
-← Blog · Updated October 2026
+← Blog · Updated December 2026
 
 # How Long Should a Meta Description Be? (With Examples)
 
@@ -3828,6 +3828,10 @@ A tighter version keeps the same promise in fewer words: "Free online word count
 ## How to add and check it
 
 The description lives in the head of your page as a meta tag. Our Meta Tag Generator builds the code for you and shows a live preview of how the title and description may look in search, so you can see whether they fit. To count characters in any draft, paste it into the Word Counter . The title matters as much as the description, so score it first with our Headline Analyzer and check that the two work together. For the rest of your page basics, see our On-Page SEO Checklist .
+
+## A five-minute audit for descriptions you already have
+
+If your site already has descriptions, do not rewrite them all at once. Export the list of pages that actually get impressions in Google Search Console, sort by impressions, and work down from the top. For each one, ask three questions. Does the description name the thing the searcher typed, in words close to theirs? Does it say something the title does not already say, instead of repeating it in a longer sentence? And would it still make sense if Google showed only the first half on a narrow phone screen? If the answer to any of those is no, rewrite that one description, keep the important clause first, and move on. Ten careful rewrites on pages people already see will do more than a hundred automatic ones on pages nobody reaches. Check the same pages again a few weeks later: if Google is still replacing your text with its own snippet, the page content itself probably does not match the query as closely as you think, and that is a content fix, not a description fix.
 
 ## Frequently asked questions
 
@@ -4447,7 +4451,7 @@ URL: https://rankforgetool.com/blog/how-to-do-keyword-research-for-free
 
 Find the right keywords without paid tools, using Google suggestions, Search Console, Trends and a simple spreadsheet. A free step-by-step method.
 
-← Blog · Updated October 2026
+← Blog · Updated December 2026
 
 # How to Do Keyword Research for Free
 
@@ -4506,6 +4510,10 @@ Place your main keyword naturally in the page title, the main heading, the openi
 - Repeating the same keyword unnaturally.
 
 - Never revisiting old research. Interests and search habits change, so refresh your list every few months.
+
+## Turning a keyword list into a publishing order
+
+A spreadsheet full of keywords is not a plan until you decide what to write first. A simple order that works for a small site is to score each keyword on three things you can judge without paid data: how clearly you can answer it better than the pages already ranking, how close it sits to something you sell or offer, and how many other pages on your site it can link to and from. Write the clear, close, well-connected topics first, even if a tool guesses a bigger search volume for a vague one. Then publish in clusters: one main guide, followed by the narrower questions around it, each linking back to the guide. That structure helps readers move through your site and helps search engines see which page should rank for the broad term. Revisit the list every month or two, because Search Console will start showing you queries you never planned for, and those real queries are usually better raw material than another round of guessing.
 
 ## Frequently asked questions
 
@@ -5053,7 +5061,7 @@ URL: https://rankforgetool.com/blog/on-page-seo-checklist-for-beginners
 
 A practical on-page SEO checklist covering titles, descriptions, URLs, headings, content, images, internal links and page speed, with tips to apply today.
 
-← Blog · Updated October 2026
+← Blog · Updated December 2026
 
 # On-Page SEO Checklist for Beginners
 
@@ -5135,6 +5143,10 @@ Review important pages every few months. Fix outdated facts, add new sections, a
 
 Keep reading: how many words a blog post should be and how to compress images for the web .
 
+## What to do when you only have an hour
+
+A twelve-item checklist can feel like a wall, so here is the order that gives a beginner the most back from one sitting. Spend the first ten minutes on the title tag and the opening paragraph: together they decide whether the page looks relevant to a searcher and whether a visitor stays. Next, scan the headings and make sure they read like a sensible outline of the page on their own, because that outline is what both skimming readers and search engines use to understand the structure. Then add internal links from your most-visited pages to this one, using words that describe the destination rather than "click here". Finish by opening the page on your phone and reading it as a stranger would, fixing anything that is hard to tap, hard to read, or slow to appear. Everything else on the checklist still matters, but those four passes cover relevance, structure, discovery and basic usability, which is where most beginner pages lose their rankings.
+
 ## Frequently asked questions
 
 What is on-page SEO?
@@ -5179,7 +5191,7 @@ URL: https://rankforgetool.com/blog/open-graph-protocol-why-content-looks-broken
 
 Learn what Open Graph tags are, why missing og:title, og:description and og:image ruin Facebook, X and LinkedIn previews, and how to fix them in minutes.
 
-← Blog · Updated November 2026
+← Blog · Updated December 2026
 
 # Open Graph Protocol: Why Your Content Looks Broken on Social Media
 
@@ -5238,6 +5250,10 @@ When someone shares that link, the platform has everything it needs: a title tha
 Fixing the tags is only half the job, because social platforms cache previews. The first time someone shares your link, the platform saves a copy of the preview, and it may keep showing that old copy for days even after you update the HTML. That is why the fix step in this guide includes clearing the cache with the platform's debugger tool: it forces the platform to fetch your page again and rebuild the preview from the new tags.
 
 If the preview is still wrong after clearing the cache, work through these checks in order. First, view the page source and confirm the og: tags are actually in the <head> and not added later by JavaScript, which some crawlers do not run. Second, open the og:image URL directly in a browser and check that it loads, uses https://, and is at least 1200 × 630 pixels. Third, check for conflicting tags — two different og:title tags, or a plugin that overwrites yours, will leave the platform guessing. Finally, share the link again in a fresh post rather than editing an old one, because some platforms do not refresh previews on posts that already exist.
+
+## Testing a preview before you share the link
+
+Do not discover a broken preview from the post itself. Before you share a new page, paste its address into the preview tools the platforms provide: Facebook's Sharing Debugger, LinkedIn's Post Inspector and X's card validator each fetch the page the way their crawler would and show you the title, description and image they found. If the image is missing or cropped badly, fix the tags or the image size, then use the same tool's rescrape option so the platform fetches a fresh copy instead of reusing its cached one. Pay attention to the image dimensions the tool reports, because a preview can look fine in the debugger and still crop awkwardly in a feed if the important part of the image sits near an edge. Keep text and faces near the centre, give the image a plain descriptive file name, and re-test after any redesign that touches your page template, since one template change can quietly break the previews of every page on the site at once.
 
 ## Frequently asked questions
 
