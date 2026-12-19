@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://rankforgetool.com/</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://rankforgetool.com/tools</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://rankforgetool.com/blog</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://rankforgetool.com/about</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://rankforgetool.com/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://rankforgetool.com/tools</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://rankforgetool.com/blog</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://rankforgetool.com/about</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://rankforgetool.com/tools/geo-score-checker</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rankforgetool.com/tools/schema-markup-generator</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://rankforgetool.com/tools/xml-sitemap-generator</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -61,4 +61,6 @@
   <url><loc>https://rankforgetool.com/tools/pdf-to-jpg</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://rankforgetool.com/blog/how-to-convert-images-jpg-png-webp</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://rankforgetool.com/blog/how-to-convert-pdf-to-jpg</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rankforgetool.com/tools/text-diff-checker</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://rankforgetool.com/blog/how-to-compare-two-versions-of-a-page</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>

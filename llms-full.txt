@@ -114,17 +114,17 @@ Good SEO tools should not be locked behind expensive subscriptions. We build sim
 
 ## What we offer
 
-RankForge has 24 free tools, in four groups:
+RankForge has 27 free tools, in four groups:
 
 - Technical SEO: Meta Tag Generator , XML Sitemap Generator , Robots.txt Generator , Schema Markup Generator , Heading Structure Checker , Hreflang Generator , Slug Generator and Canonical URL Generator , Open Graph Preview Checker and Image Compressor .
 
-- Content and readability: Word Counter , Keyword Density Checker , Readability Score Checker , Headline Analyzer , Text Case Converter , Lorem Ipsum Generator and Alt Text Checker .
+- Content and readability: Word Counter , Text Diff Checker , Keyword Density Checker , Readability Score Checker , Headline Analyzer , Text Case Converter , Lorem Ipsum Generator and Alt Text Checker .
 
 - AI search and GEO: GEO Score Checker , AI Readiness Checker and LLMs.txt Generator .
 
 - Everyday utilities: Password Generator , URL Encoder / Decoder , Base64 Encoder / Decoder and UTM Campaign Builder .
 
-Alongside the tools, the blog publishes plain-English guides on SEO basics, keyword research, on-page and technical SEO, and GEO: how answer engines read pages, schema markup, sitemaps, headings, readability, headlines, meta descriptions, passwords, canonical URLs, Base64, URL encoding, UTM parameters, alt text, WhatsApp previews, image compression and more.
+Alongside the tools, the blog publishes plain-English guides on SEO basics, keyword research, on-page and technical SEO, and GEO: how answer engines read pages, schema markup, sitemaps, headings, readability, headlines, meta descriptions, passwords, canonical URLs, Base64, URL encoding, UTM parameters, alt text, WhatsApp previews, image compression, comparing two versions of a page and more.
 
 ## How RankForge grows
 
@@ -186,7 +186,7 @@ Schema Markup Generator Valid JSON-LD for Article, FAQ, Product and LocalBusines
 
 Write text that reads well, uses keywords naturally and can be quoted.
 
-Readability Checker Flesch Reading Ease and grade level for any text Keyword Density Checker Your most used words and phrases, with percentages Word & Character Counter Words, characters, sentences and reading time H1 & Heading Structure Checker Spot skipped or missing headings and see your H1–H6 order Alt Text Checker Find images with missing, empty or overlong alt text Text Case Converter Upper, lower, title and sentence case in one click Lorem Ipsum Generator Placeholder text with the word count you need
+Readability Checker Flesch Reading Ease and grade level for any text Keyword Density Checker Your most used words and phrases, with percentages Word & Character Counter Words, characters, sentences and reading time Text Diff Checker Compare two versions and see added and removed lines highlighted H1 & Heading Structure Checker Spot skipped or missing headings and see your H1–H6 order Alt Text Checker Find images with missing, empty or overlong alt text Text Case Converter Upper, lower, title and sentence case in one click Lorem Ipsum Generator Placeholder text with the word count you need
 
 ## Technical files & speed
 
@@ -206,7 +206,7 @@ Practical, plain-English guides on SEO, GEO, schema, sitemaps, readability, keyw
 
 Plain-English guides on SEO, GEO and the tools that support them.
 
-How to Convert PDF to JPG Every page as an image, without uploading your document 18 Dec 2026 · By Abdullah · Guide How to Convert JPG, PNG and WebP Images Pick the right format, and know when converting is the wrong move 18 Dec 2026 · By Abdullah · Guide What Is Hreflang and How to Add It Return tags, x-default and the code mistakes that make Google ignore the whole set 14 Dec 2026 · By Abdullah · Guide How to Compress Images for the Web Resize first, then WebP at quality 80: shrink phone photos without ruining them 12 Dec 2026 · By Abdullah · Guide Why WhatsApp Shows the Wrong Preview WhatsApp caches previews hard and has no debugger: why it sticks, and how to force a fresh one 5 Dec 2026 · By Abdullah · Guide How to Write Alt Text That Helps SEO and Accessibility Short descriptions that tell screen readers and Google what your images show 28 Nov 2026 · By Abdullah · Guide What Are UTM Parameters and How to Use Them Tagged links that show which post, ad or email sent each visitor 21 Nov 2026 · By Abdullah · Guide Where Base64 Shows Up and What It Does Base64 hides in email, logins and data URLs: what it does and what it cannot do 15 Nov 2026 · By Abdullah · Guide When URLs Need Encoding (and When They Don't) Spaces, Arabic text and & inside a value break links quietly: how to fix them 13 Nov 2026 · By Abdullah · Guide What Is a Canonical URL and How to Set One How canonical tags stop duplicate-content problems and how to add one 12 Nov 2026 · By Abdullah · Guide How to Write Headlines That Get Clicks What makes a headline clear and specific, and how to test yours 6 Nov 2026 · By Abdullah · Guide How to Optimize Content for GEO Success in 2027 Practical steps to make your content ready for AI answer engines 4 Nov 2026 · By Abdullah · Guide What Is GEO? Generative Engine Optimization Explained Beginner guide to GEO and how it differs from traditional SEO 31 Oct 2026 · By Abdullah · Guide What Is Schema Markup and How to Add It Why schema matters for Google and AI systems, and how to add JSON-LD 2 Nov 2026 · By Abdullah · Guide What Is an XML Sitemap and How to Create One Why sitemaps still matter and how to build and submit one 3 Nov 2026 · By Abdullah · Guide What Is an llms.txt File and Should You Add One? How llms.txt differs from robots.txt and when it helps GEO 2 Nov 2026 · By Abdullah · Guide How LLMs and Answer Engines Read Webpages Differences between traditional crawlers and modern AI systems 2 Nov 2026 · By Abdullah · Guide Open Graph Protocol: Why Content Looks Broken on Social Fix missing og:title, description and image tags 2 Nov 2026 · By Abdullah · Guide What Is SEO and How Does It Work in 2026? Crawl, index, rank — and a simple plan you can start this week 1 Oct 2026 · By Abdullah · Guide On-Page SEO Checklist for Beginners Practical checklist you can work through page by page 1 Oct 2026 · By Abdullah · Guide How to Do Keyword Research for Free Find useful keywords without paid tools 1 Oct 2026 · By Abdullah · Guide What Is Keyword Density? Why there is no perfect percentage and how to place keywords naturally 1 Oct 2026 · By Abdullah · Guide What Is a Readability Score? Flesch Reading Ease and why clear writing helps SEO and AI 31 Oct 2026 · By Abdullah · Guide How Long Should a Meta Description Be? Recommended length and tips for better click-through rates 1 Oct 2026 · By Abdullah · Guide How Many Words Should a Blog Post Be? Word count guidelines that actually help readers and search engines 1 Oct 2026 · By Abdullah · Guide How to Write SEO-Friendly URL Slugs Clean, readable slugs that support rankings and sharing 1 Oct 2026 · By Abdullah · Guide Title Case vs Sentence Case for Headlines Which style to use and when 1 Oct 2026 · By Abdullah · Guide What Is a Robots.txt File? Rules, common examples and mistakes to avoid 1 Oct 2026 · By Abdullah · Guide What Is Lorem Ipsum? When placeholder text helps and when it hurts 1 Oct 2026 · By Abdullah · Guide How to Create a Strong Password Practical tips for passwords that stay hard to guess 1 Oct 2026 · By Abdullah · Guide What Is Heading Structure and How to Check It Why H1–H6 order matters for readers, SEO and AI systems 5 Nov 2026 · By Abdullah · Guide
+How to Compare Two Versions of a Page Catch price, date and wording edits before you publish, with a line-by-line diff 19 Dec 2026 · By Abdullah · Guide How to Convert PDF to JPG Every page as an image, without uploading your document 18 Dec 2026 · By Abdullah · Guide How to Convert JPG, PNG and WebP Images Pick the right format, and know when converting is the wrong move 18 Dec 2026 · By Abdullah · Guide What Is Hreflang and How to Add It Return tags, x-default and the code mistakes that make Google ignore the whole set 14 Dec 2026 · By Abdullah · Guide How to Compress Images for the Web Resize first, then WebP at quality 80: shrink phone photos without ruining them 12 Dec 2026 · By Abdullah · Guide Why WhatsApp Shows the Wrong Preview WhatsApp caches previews hard and has no debugger: why it sticks, and how to force a fresh one 5 Dec 2026 · By Abdullah · Guide How to Write Alt Text That Helps SEO and Accessibility Short descriptions that tell screen readers and Google what your images show 28 Nov 2026 · By Abdullah · Guide What Are UTM Parameters and How to Use Them Tagged links that show which post, ad or email sent each visitor 21 Nov 2026 · By Abdullah · Guide Where Base64 Shows Up and What It Does Base64 hides in email, logins and data URLs: what it does and what it cannot do 15 Nov 2026 · By Abdullah · Guide When URLs Need Encoding (and When They Don't) Spaces, Arabic text and & inside a value break links quietly: how to fix them 13 Nov 2026 · By Abdullah · Guide What Is a Canonical URL and How to Set One How canonical tags stop duplicate-content problems and how to add one 12 Nov 2026 · By Abdullah · Guide How to Write Headlines That Get Clicks What makes a headline clear and specific, and how to test yours 6 Nov 2026 · By Abdullah · Guide How to Optimize Content for GEO Success in 2027 Practical steps to make your content ready for AI answer engines 4 Nov 2026 · By Abdullah · Guide What Is GEO? Generative Engine Optimization Explained Beginner guide to GEO and how it differs from traditional SEO 31 Oct 2026 · By Abdullah · Guide What Is Schema Markup and How to Add It Why schema matters for Google and AI systems, and how to add JSON-LD 2 Nov 2026 · By Abdullah · Guide What Is an XML Sitemap and How to Create One Why sitemaps still matter and how to build and submit one 3 Nov 2026 · By Abdullah · Guide What Is an llms.txt File and Should You Add One? How llms.txt differs from robots.txt and when it helps GEO 2 Nov 2026 · By Abdullah · Guide How LLMs and Answer Engines Read Webpages Differences between traditional crawlers and modern AI systems 2 Nov 2026 · By Abdullah · Guide Open Graph Protocol: Why Content Looks Broken on Social Fix missing og:title, description and image tags 2 Nov 2026 · By Abdullah · Guide What Is SEO and How Does It Work in 2026? Crawl, index, rank — and a simple plan you can start this week 1 Oct 2026 · By Abdullah · Guide On-Page SEO Checklist for Beginners Practical checklist you can work through page by page 1 Oct 2026 · By Abdullah · Guide How to Do Keyword Research for Free Find useful keywords without paid tools 1 Oct 2026 · By Abdullah · Guide What Is Keyword Density? Why there is no perfect percentage and how to place keywords naturally 1 Oct 2026 · By Abdullah · Guide What Is a Readability Score? Flesch Reading Ease and why clear writing helps SEO and AI 31 Oct 2026 · By Abdullah · Guide How Long Should a Meta Description Be? Recommended length and tips for better click-through rates 1 Oct 2026 · By Abdullah · Guide How Many Words Should a Blog Post Be? Word count guidelines that actually help readers and search engines 1 Oct 2026 · By Abdullah · Guide How to Write SEO-Friendly URL Slugs Clean, readable slugs that support rankings and sharing 1 Oct 2026 · By Abdullah · Guide Title Case vs Sentence Case for Headlines Which style to use and when 1 Oct 2026 · By Abdullah · Guide What Is a Robots.txt File? Rules, common examples and mistakes to avoid 1 Oct 2026 · By Abdullah · Guide What Is Lorem Ipsum? When placeholder text helps and when it hurts 1 Oct 2026 · By Abdullah · Guide How to Create a Strong Password Practical tips for passwords that stay hard to guess 1 Oct 2026 · By Abdullah · Guide What Is Heading Structure and How to Check It Why H1–H6 order matters for readers, SEO and AI systems 5 Nov 2026 · By Abdullah · Guide
 
 ---
 
@@ -3112,6 +3112,102 @@ Meta Tag Generator · Word & Character Counter · Slug Generator · Robots.txt G
 
 ---
 
+## Text Diff Checker: Compare Two Texts Free Online
+
+URL: https://rankforgetool.com/tools/text-diff-checker
+
+Compare two texts and see added, removed and unchanged lines highlighted. Free text diff checker that runs in your browser, so nothing is uploaded.
+
+# Text Diff Checker
+
+Paste the old version on the left and the new version on the right. The checker lines them up and highlights every line that was added, removed or left alone, so an edit cannot hide in a wall of text. Everything runs in your browser. Nothing you paste is uploaded.
+
+Original text
+
+New text
+
+Ignore capital letters Ignore extra spaces Show changed lines only
+
+Compare texts Try a sample Swap sides Copy diff Clear
+
+Paste two versions above, then press "Compare texts". Green lines were added, red lines were removed, grey lines did not change.
+
+## How to use this text diff checker
+
+Paste the earlier version of your text into the left box and the edited version into the right box, then press "Compare texts". The tool splits both texts into lines, finds the longest run of lines they share in the same order, and marks everything outside that shared run. A line that only exists in the new text shows up green with a plus sign. A line that only existed in the old text shows up red with a minus sign. Lines in both stay grey. A changed line counts as one removal plus one addition, which is why an edited sentence appears as a red line followed by a green one.
+
+Two settings save you from noise. "Ignore capital letters" treats "Delivery" and "delivery" as the same line, which helps when someone restyled your headings. "Ignore extra spaces" treats lines that differ only in spacing as equal, which helps after text has been through a word processor or an email thread. "Show changed lines only" hides the grey lines when a long document has only a handful of edits and you want to read just those. The summary above the result counts added, removed and unchanged lines and gives a similarity percentage, so you can tell a light tidy-up from a rewrite at a glance.
+
+One honest limit: this checker compares whole lines, not individual words. If one word changes inside a long paragraph, the whole paragraph line is flagged and you still have to spot the word yourself. The fix is simple. Break long paragraphs into shorter lines before you compare, or paste the suspect paragraph on its own. Short lines make a diff far easier to read, and that is true of every diff tool, not just this one.
+
+## Why it matters
+
+Edits you cannot see are edits you did not approve. A client sends back your draft with "just a few tweaks" and one of those tweaks quietly changes a price, a date or a promise. A page you updated last month loses a paragraph during a copy and paste, and nobody notices until a reader asks where the refund policy went. Reading two versions side by side with your own eyes is slow and, worse, unreliable. Your brain reads what it expects to see, so a changed number in the middle of a familiar sentence slides straight past.
+
+A diff does the boring part perfectly. It never gets tired, never skims, and flags the one altered line in a 400-line document as reliably as it flags fifty. That makes it the right last check before you publish an updated page, accept a writer's revision, or overwrite a file you cannot easily restore. It also settles arguments. When someone swears a sentence was always there, the diff shows exactly when it arrived.
+
+## Example: a product page edit, checked
+
+Say your product page says "Free delivery on orders over $50" and "Returns within 30 days", and a colleague sends back an updated version. You paste both into the checker. The summary reads: 2 lines added, 2 lines removed, 38 lines unchanged, 95 percent similar. That sounds like a light edit. The highlighted lines tell the real story. The delivery line now reads "Free delivery on orders over $75", and the returns line now says "Returns within 14 days". Two small numbers, both changed in the business's favour, neither mentioned in your colleague's message.
+
+Without the diff, you would probably have skimmed the page, seen the same headings in the same order, and published it. With the diff, the whole check took ten seconds and you caught the only two lines that mattered. That is the pattern to remember: a high similarity score does not mean a safe edit. It means the changes are few, which makes each one worth reading closely.
+
+## Common mistakes to avoid
+
+- Comparing a draft against itself. If the summary says 100 percent similar, check you actually pasted two different versions before you celebrate.
+
+- Pasting one giant paragraph per box. A single changed word flags the whole block. Split the text into lines first so the diff can point at the right place.
+
+- Trusting the similarity percentage on its own. One changed price in a long page still scores above 95 percent. Read the red and green lines.
+
+- Forgetting that moved text looks like a deletion plus an addition. If a paragraph was relocated, the diff shows it leaving one spot and arriving in another. Nothing was lost.
+
+- Leaving "ignore extra spaces" off after text has passed through email or a word processor. Invisible spacing changes can flag half the document and bury the real edits.
+
+## Frequently asked questions
+
+Is my text uploaded to a server?
+
+No. The comparison runs entirely in your browser. Nothing you paste is sent to RankForge or stored anywhere, which makes the tool safe for client drafts, unpublished prices and other text you would not put in an email.
+
+How does the checker decide what changed?
+
+It splits both texts into lines and finds the longest sequence of lines that appears in both, in the same order. Lines outside that shared sequence are reported as added or removed. This is the same basic idea behind the diff tools programmers use, applied to plain text.
+
+Why does one edited sentence show as two lines?
+
+Because the old sentence and the new sentence are different lines. The checker shows the old one in red and the new one in green, one after the other, so you can read both and judge the change. A line that was purely added or purely deleted shows on its own.
+
+What does the similarity percentage mean?
+
+It compares the number of unchanged lines with the total lines in both versions. Two identical texts score 100 percent. A score in the nineties usually means a light edit, and anything under 70 percent means heavy rewriting. Treat it as a rough guide, then read the highlighted lines.
+
+Can I compare very long documents?
+
+Yes, up to a point. The checker handles thousands of lines comfortably, and it trims the identical start and end of both texts before comparing, which speeds things up a lot. If both versions are enormous and different almost everywhere, it will ask you to compare in sections instead of freezing your tab.
+
+Can I compare code, lists or CSV data?
+
+Yes. Anything made of lines works: a price list, a set of URLs, email addresses, product names, or a block of HTML. Paste one item per line and the added and removed items stand out immediately.
+
+## Read the guide
+
+How to Compare Two Versions of a Page Without Missing an Edit
+
+## Related tools
+
+- Word & Character Counter
+
+- Readability Score Checker
+
+- Keyword Density Checker
+
+## More free tools
+
+Word Counter · Text Case Converter · Heading Structure Checker
+
+---
+
 ## URL Encoder & Decoder: Free Percent-Encoding Tool
 
 URL: https://rankforgetool.com/tools/url-encoder-decoder
@@ -3994,6 +4090,118 @@ RankForge cites primary documentation rather than other blogs. If a link has mov
 ## Written by Abdullah
 
 Abdullah builds and maintains RankForge, and writes the guides behind each tool. The advice here comes from running the tools on real pages and checking it against Google's own documentation, which is linked under every guide. More about RankForge .
+
+---
+
+## How to Compare Two Page Versions | RankForge
+
+URL: https://rankforgetool.com/blog/how-to-compare-two-versions-of-a-page
+
+Someone edited your page and you cannot spot what changed. Compare two versions line by line, read the diff, and catch price or date edits before you publish.
+
+← Blog · Published December 19, 2026 · By Abdullah
+
+# How to Compare Two Versions of a Page Without Missing an Edit
+
+Someone sends your page back with "just a few tweaks". The headings look the same. The paragraphs sit where you left them. You publish it, and a week later a customer asks why free delivery now starts at $75 when your homepage still says $50.
+
+That edit was in the version you approved. You just never saw it. I have done versions of this myself, usually late in the day, and the fix is not "read more carefully". The fix is to stop reading both versions with your eyes and let a text diff checker point at the lines that changed.
+
+Quick answer: Paste the old version and the new version into a text diff checker, old on the left and new on the right. Added lines show in green, removed lines in red, and unchanged lines stay grey. Then read only the coloured lines. A two-minute check catches price, date and wording edits that a full read-through misses.
+
+## Why your eyes are bad at this job
+
+Reading is pattern matching. When a sentence has the shape you expect, your brain fills in the details you remember and moves on. That is handy for reading a novel. It is a liability when the whole point is spotting the one word that is different.
+
+Numbers are the worst case. "Returns within 30 days" and "Returns within 14 days" look almost identical at a glance, and the second one creates angry customers. Dates, prices, percentages and words like "not" all hide the same way. So do deleted sentences. A missing paragraph leaves no hole you can see, because the text around it closes up neatly.
+
+Programmers solved this problem decades ago with diff tools, because nobody can eyeball two versions of a file and reliably find the changes. Writers and site owners have the same problem with pages. They just tend to trust their eyes for longer.
+
+## How to compare two versions, step by step
+
+Open the Text Diff Checker . Paste the version you already trust into the left box. That might be the live page text, the draft you sent out, or the copy from last month. Paste the new version into the right box and press "Compare texts".
+
+Read the summary first. It tells you how many lines were added, how many were removed, how many stayed the same, and how similar the two versions are overall. Then scroll the result and read the red and green lines. Grey lines are context. On a long page with a light edit, turn on "Show changed lines only" and the whole review shrinks to a short list you can actually finish.
+
+One detail matters before you paste. The checker compares line by line, so give it lines worth comparing. If your page copy arrives as one giant block with no breaks, a single changed word flags the entire block and you are back to hunting. Paste paragraph by paragraph, or break long paragraphs at sentence boundaries first. Thirty seconds of formatting buys you a diff that points at the right sentence.
+
+While you are there, run the new version through the Word Counter too. If a "light tidy-up" quietly cut 300 words, the counts will say so before the diff even loads.
+
+## How to read what the diff shows you
+
+A green line with a plus sign exists only in the new version. A red line with a minus sign exists only in the old one. An edited sentence shows as both: the old wording in red, the new wording in green right after it. Read those pairs slowly. That is where meaning changes.
+
+Watch for three patterns. First, changed numbers in otherwise identical lines, because they are easy to approve by accident. Second, a red line with no green partner, which means something was deleted outright. Ask whether that deletion was agreed. Third, a green line with no red partner near the top of the page, because new claims near the headline carry more weight than the same claim buried at the bottom.
+
+Moved text needs a cooler head. If a paragraph was relocated, the diff shows it leaving one place and arriving in another. That looks alarming in the summary and usually means nothing. Check that the red block and the green block match, then move on.
+
+Similarity scores deserve suspicion, not comfort. A page can score 98 percent similar and still contain the one edit that costs you money. The percentage tells you how much changed. It says nothing about whether the change was a good idea. I treat a high score as a reason to read the coloured lines more carefully, since there are so few of them.
+
+## A worked example with real stakes
+
+Say your product page has five short lines near the buy button: the price, the delivery threshold, the returns window, the sizes in stock, and a note about the waterproof upper. A colleague updates the page and tells you they added a warranty line. True, as far as it goes.
+
+You paste both versions into the checker. The summary says two lines added, two removed, and the rest unchanged. The green lines are the new warranty note and a delivery line that now reads "Free delivery on orders over $75". The red lines are the old delivery line at $50 and a returns line that said 30 days, replaced by a green one saying 14 days. Three changes, one of them mentioned to you.
+
+None of this makes your colleague a villain. Prices and policies change, and updating the page was probably the right call. The problem is publishing terms you have not seen, while your homepage, your ads and your checkout still promise the old ones. The diff turns that surprise into a two-minute conversation before anything goes live.
+
+## When the diff flags everything
+
+Sometimes you compare two versions that should be nearly identical and half the lines light up. Before you panic, check the boring causes. Text that passed through email or a word processor often picks up double spaces and trailing spaces. Headings get recapitalised by helpful software. Either one makes lines differ on paper while reading exactly the same.
+
+That is what the two ignore settings are for. "Ignore extra spaces" treats lines that differ only in spacing as equal. "Ignore capital letters" does the same for casing. Turn them on, compare again, and whatever still shows up is a real edit. If the result is still a sea of red and green, the versions really are far apart, and comparing them section by section will tell you more than one giant result.
+
+There is a limit worth admitting. A line diff cannot tell you whether an edit is good. It cannot judge tone, spot a claim that needs a source, or notice that the new paragraph contradicts your on-page SEO checklist . It does one job: it shows you exactly what changed, so your judgement gets applied to the right lines instead of the whole page.
+
+## Make it a habit, not a rescue
+
+The best time to compare versions is before you publish, every time, while the old version is still easy to get. Keep a plain-text copy of important pages somewhere you control. When an update comes back from a writer, a colleague or your own tired brain at midnight, run the diff before the page goes live, not after a customer finds the problem.
+
+The same habit pays off outside page copy. Compare a price list before and after a bulk edit. Compare your URL list before and after a site migration, one address per line, and the missing pages stand out in red. Compare the meta descriptions you planned against the ones that actually shipped, and check the lengths with the Title and Meta Description Checker while you are at it.
+
+Start with the next edit that lands in your inbox. Paste the old version on the left, the new one on the right, and read the coloured lines in the Text Diff Checker before you approve anything. If the changes are all ones you expected, you have lost two minutes. If one of them is a surprise, you have just saved yourself a much longer afternoon.
+
+## Frequently asked questions
+
+How do I compare two versions of a page for free?
+
+Copy the text of the old version and the new version into the RankForge Text Diff Checker, old on the left and new on the right, then press Compare texts. Added lines show in green, removed lines in red, and nothing you paste leaves your browser.
+
+Why did I miss an edit when I read both versions myself?
+
+Because you read what you expect to see. Familiar headings and sentence shapes make a changed number or a swapped word easy to skim past. A line-by-line diff flags every changed line, including the ones your eye would skip.
+
+What does a high similarity score actually tell me?
+
+Only that few lines changed. A page that is 98 percent similar can still hide a changed price, date or promise in the remaining 2 percent. Read the highlighted lines instead of trusting the percentage.
+
+Why does a moved paragraph look deleted and added?
+
+A diff tracks lines in order. When a paragraph moves, it leaves its old position and arrives in a new one, so the checker reports a removal at the first spot and an addition at the second. The text is not lost, it just changed places.
+
+Can I compare lists, prices or URLs this way?
+
+Yes. Put one item per line and compare. New items show in green, missing items in red. It works for price lists, URL lists, product names, email addresses and blocks of HTML.
+
+## Keep reading
+
+- How Many Words Should a Blog Post Be?
+
+- What Is a Readability Score and Why It Matters for SEO
+
+- On-Page SEO Checklist for Beginners
+
+## Sources and further reading
+
+- GNU diffutils manual: comparing and merging files
+
+- Git documentation: git-diff
+
+RankForge cites primary documentation rather than other blogs. If a link has moved, search the title on the publisher's site.
+
+## Written by Abdullah
+
+Abdullah builds and maintains RankForge, and writes the guides behind each tool. The advice here comes from running the tools on real pages and checking it against primary documentation, which is linked under every guide. More about RankForge .
 
 ---
 

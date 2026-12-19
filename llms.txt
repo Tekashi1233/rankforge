@@ -1,10 +1,10 @@
 # RankForge
 
-> RankForge provides a free browser-based image and PDF converter plus SEO and GEO tools that run entirely on the user's device. No sign-up required. Tools are grouped into four jobs — fix how your page appears in Google; get found by AI answer engines; check your writing before you publish; and generate the technical files crawlers read. Tools include image converter, PDF to JPG converter, meta tag generator, headline analyzer, word counter, slug generator, robots.txt generator, keyword density checker, readability score checker, text case converter, password generator, lorem ipsum generator, AI readiness checker, GEO score checker, schema markup generator, XML sitemap generator, heading structure checker, hreflang generator, canonical URL generator, llms.txt generator, URL encoder / decoder, Base64 encoder / decoder, UTM campaign builder, alt text checker, Open Graph preview checker and image compressor. The site also publishes plain-English beginner guides on SEO and Generative Engine Optimization, including guides on WhatsApp link previews and compressing images for the web.
+> RankForge provides a free browser-based image and PDF converter plus SEO and GEO tools that run entirely on the user's device. No sign-up required. Tools are grouped into four jobs — fix how your page appears in Google; get found by AI answer engines; check your writing before you publish; and generate the technical files crawlers read. Tools include image converter, PDF to JPG converter, meta tag generator, headline analyzer, word counter, slug generator, robots.txt generator, keyword density checker, readability score checker, text case converter, password generator, lorem ipsum generator, AI readiness checker, GEO score checker, schema markup generator, XML sitemap generator, heading structure checker, hreflang generator, canonical URL generator, llms.txt generator, URL encoder / decoder, Base64 encoder / decoder, UTM campaign builder, alt text checker, Open Graph preview checker, image compressor and text diff checker. The site also publishes plain-English beginner guides on SEO and Generative Engine Optimization, including guides on WhatsApp link previews and compressing images for the web.
 
 ## What this site is
 
-RankForge is a free, no-sign-up collection of 26 browser-based tools: an image converter, a PDF to JPG converter, and 24 SEO and GEO tools. Every tool runs entirely in the visitor's browser: nothing typed into
+RankForge is a free, no-sign-up collection of 27 browser-based tools: an image converter, a PDF to JPG converter, and 25 SEO and GEO tools. Every tool runs entirely in the visitor's browser: nothing typed into
 a tool is sent to a server, which is why no account is needed.
 
 - **Who it is for:** small-business owners, freelance writers and marketers
@@ -43,10 +43,12 @@ a tool is sent to a server, which is why no account is needed.
 - [Alt Text Checker](https://rankforgetool.com/tools/alt-text-checker): Check alt text against the 125-character guideline, or get a suggested alt from a description of the image
 - [Open Graph Preview Checker](https://rankforgetool.com/tools/open-graph-preview-checker): See how a link looks on Facebook, X, LinkedIn and WhatsApp, with warnings for missing Open Graph tags
 - [Image Compressor](https://rankforgetool.com/tools/image-compressor): Resize and compress images to WebP, JPEG or PNG in the browser, with before and after sizes and nothing uploaded
+- [Text Diff Checker](https://rankforgetool.com/tools/text-diff-checker): Compare two texts line by line and see added, removed and unchanged lines highlighted, with a similarity score and nothing uploaded
 
 ## Guides
 
 - [How to Convert PDF to JPG](https://rankforgetool.com/blog/how-to-convert-pdf-to-jpg): Convert PDF pages to JPG without uploading the document
+- [How to Compare Two Versions of a Page Without Missing an Edit](https://rankforgetool.com/blog/how-to-compare-two-versions-of-a-page): Compare two page versions line by line and catch price, date and wording edits before publishing
 - [How to Convert JPG, PNG and WebP Images](https://rankforgetool.com/blog/how-to-convert-images-jpg-png-webp): Pick the right image format and convert privately in the browser
 
 - [What Is GEO?](https://rankforgetool.com/blog/what-is-geo-generative-engine-optimization): Beginner guide to Generative Engine Optimization

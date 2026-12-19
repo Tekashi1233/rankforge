@@ -5,8 +5,15 @@
     <link>https://rankforgetool.com/blog</link>
     <description>Practical, plain-English guides on SEO, GEO, and browser-based tools from RankForge.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://rankforgetool.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How to Compare Two Versions of a Page Without Missing an Edit</title>
+      <link>https://rankforgetool.com/blog/how-to-compare-two-versions-of-a-page</link>
+      <guid isPermaLink="true">https://rankforgetool.com/blog/how-to-compare-two-versions-of-a-page</guid>
+      <description>Someone edited your page and you cannot spot what changed. Compare two versions line by line, read the diff, and catch price or date edits before you publish.</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>How to Convert PDF to JPG (Without Uploading Your Document)</title>
       <link>https://rankforgetool.com/blog/how-to-convert-pdf-to-jpg</link>
