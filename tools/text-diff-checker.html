@@ -1,0 +1,192 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Text Diff Checker: Compare Two Texts Free Online</title><meta name="description" content="Compare two texts and see added, removed and unchanged lines highlighted. Free text diff checker that runs in your browser, so nothing is uploaded."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"></noscript><link rel="stylesheet" href="../style.css"><link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="icon" href="../favicon.png" type="image/png"><link rel="apple-touch-icon" href="../favicon.png"><link rel="alternate" type="application/rss+xml" title="RankForge SEO Blog" href="https://rankforgetool.com/rss.xml"><link rel="canonical" href="https://rankforgetool.com/tools/text-diff-checker"><link rel="alternate" hreflang="en-US" href="https://rankforgetool.com/tools/text-diff-checker"><link rel="alternate" hreflang="en-SA" href="https://rankforgetool.com/tools/text-diff-checker"><link rel="alternate" hreflang="x-default" href="https://rankforgetool.com/tools/text-diff-checker"><meta property="og:type" content="website"><meta property="og:site_name" content="RankForge"><meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="en_SA"><meta property="og:title" content="Text Diff Checker: Compare Two Texts Free Online"><meta property="og:description" content="Compare two texts and see added, removed and unchanged lines highlighted. Free text diff checker that runs in your browser, so nothing is uploaded."><meta property="og:url" content="https://rankforgetool.com/tools/text-diff-checker"><meta property="og:image" content="https://rankforgetool.com/og-cover.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Text Diff Checker: Compare Two Texts Free Online"><meta name="twitter:description" content="Compare two texts and see added, removed and unchanged lines highlighted. Free text diff checker that runs in your browser, so nothing is uploaded."><meta name="twitter:image" content="https://rankforgetool.com/og-cover.png"><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://rankforgetool.com/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://rankforgetool.com/tools"},{"@type":"ListItem","position":3,"name":"Text Diff Checker","item":"https://rankforgetool.com/tools/text-diff-checker"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Text Diff Checker","url":"https://rankforgetool.com/tools/text-diff-checker","applicationCategory":"BusinessApplication","operatingSystem":"Any (browser)","browserRequirements":"Requires JavaScript","description":"Compare two texts line by line in your browser and see added, removed and unchanged lines highlighted, with a similarity score. Free, no sign-up, nothing uploaded.","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"RankForge","url":"https://rankforgetool.com/","@id":"https://rankforgetool.com/#organization"}}</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5929540692555853" crossorigin="anonymous" data-rankforge-adsense="true"></script>
+<style>
+.tdgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:700px){.tdgrid{grid-template-columns:1fr}}
+.tdgrid textarea{width:100%;box-sizing:border-box;min-height:220px;padding:12px;border:1px solid #cbd5e1;border-radius:10px;font:14px/1.55 ui-monospace,Menlo,Consolas,monospace;resize:vertical}
+.tdopts{display:flex;flex-wrap:wrap;gap:16px;margin-top:14px;font-size:14px}
+.tdopts label{display:flex;gap:6px;align-items:center;cursor:pointer}
+#tdout{margin-top:16px;border:1px solid #e2e8f0;border-radius:12px;overflow:auto;max-height:560px;font:14px/1.55 ui-monospace,Menlo,Consolas,monospace;background:#fff}
+.tdline{display:flex;gap:10px;padding:3px 12px;white-space:pre-wrap;word-break:break-word}
+.tdline .sign{flex:0 0 14px;font-weight:700;text-align:center}
+.tdadd{background:#dcfce7}.tdadd .sign{color:#166534}
+.tddel{background:#fee2e2}.tddel .sign{color:#991b1b}
+.tdsame{color:#475569}
+#tdstats{margin-top:14px;font-size:15px}
+</style>
+</head><body><nav><div class="c ni"><a href="../" class="logo"><span class="lm"><img src="/images/logo.svg" alt="RankForge logo"></span>RankForge</a><ul class="nl" id="nl"><li><a href="../">Home</a></li><li><a href="/tools">All free SEO tools</a></li><li><a href="../blog">Blog</a></li><li><a href="../about">About</a></li><li><a href="../contact">Contact</a></li></ul><button id="mb" aria-label="Menu">☰</button></div></nav><main><div class="pg"><div class="c"><h1 class="t2">Text Diff Checker</h1><p class="lead">Paste the old version on the left and the new version on the right. The checker lines them up and highlights every line that was added, removed or left alone, so an edit cannot hide in a wall of text. Everything runs in your browser. Nothing you paste is uploaded.</p>
+<div class="box">
+<div class="tdgrid">
+<div><label for="tdold"><strong>Original text</strong></label><textarea id="tdold" placeholder="Paste the first version here, one paragraph or line at a time."></textarea></div>
+<div><label for="tdnew"><strong>New text</strong></label><textarea id="tdnew" placeholder="Paste the edited version here."></textarea></div>
+</div>
+<div class="tdopts">
+<label><input type="checkbox" id="tdcase"> Ignore capital letters</label>
+<label><input type="checkbox" id="tdspace"> Ignore extra spaces</label>
+<label><input type="checkbox" id="tdonly"> Show changed lines only</label>
+</div>
+<div style="margin-top:14px"><button class="btn" id="tdgo">Compare texts</button> <button class="btn g" id="tdsample">Try a sample</button> <button class="btn g" id="tdswap">Swap sides</button> <button class="btn g" id="tdcopy" disabled>Copy diff</button> <button class="btn g" id="tdclear">Clear</button></div>
+<p id="tdstats">Paste two versions above, then press "Compare texts". Green lines were added, red lines were removed, grey lines did not change.</p>
+<div id="tdout" style="display:none" aria-live="polite"></div>
+</div><div class="art" style="max-width:none;margin-top:28px">
+<h2>How to use this text diff checker</h2>
+<p>Paste the earlier version of your text into the left box and the edited version into the right box, then press "Compare texts". The tool splits both texts into lines, finds the longest run of lines they share in the same order, and marks everything outside that shared run. A line that only exists in the new text shows up green with a plus sign. A line that only existed in the old text shows up red with a minus sign. Lines in both stay grey. A changed line counts as one removal plus one addition, which is why an edited sentence appears as a red line followed by a green one.</p>
+<p>Two settings save you from noise. "Ignore capital letters" treats "Delivery" and "delivery" as the same line, which helps when someone restyled your headings. "Ignore extra spaces" treats lines that differ only in spacing as equal, which helps after text has been through a word processor or an email thread. "Show changed lines only" hides the grey lines when a long document has only a handful of edits and you want to read just those. The summary above the result counts added, removed and unchanged lines and gives a similarity percentage, so you can tell a light tidy-up from a rewrite at a glance.</p>
+<p>One honest limit: this checker compares whole lines, not individual words. If one word changes inside a long paragraph, the whole paragraph line is flagged and you still have to spot the word yourself. The fix is simple. Break long paragraphs into shorter lines before you compare, or paste the suspect paragraph on its own. Short lines make a diff far easier to read, and that is true of every diff tool, not just this one.</p>
+
+<h2>Why it matters</h2>
+<p>Edits you cannot see are edits you did not approve. A client sends back your draft with "just a few tweaks" and one of those tweaks quietly changes a price, a date or a promise. A page you updated last month loses a paragraph during a copy and paste, and nobody notices until a reader asks where the refund policy went. Reading two versions side by side with your own eyes is slow and, worse, unreliable. Your brain reads what it expects to see, so a changed number in the middle of a familiar sentence slides straight past.</p>
+<p>A diff does the boring part perfectly. It never gets tired, never skims, and flags the one altered line in a 400-line document as reliably as it flags fifty. That makes it the right last check before you publish an updated page, accept a writer's revision, or overwrite a file you cannot easily restore. It also settles arguments. When someone swears a sentence was always there, the diff shows exactly when it arrived.</p>
+
+<h2>Example: a product page edit, checked</h2>
+<p>Say your product page says "Free delivery on orders over $50" and "Returns within 30 days", and a colleague sends back an updated version. You paste both into the checker. The summary reads: 2 lines added, 2 lines removed, 38 lines unchanged, 95 percent similar. That sounds like a light edit. The highlighted lines tell the real story. The delivery line now reads "Free delivery on orders over $75", and the returns line now says "Returns within 14 days". Two small numbers, both changed in the business's favour, neither mentioned in your colleague's message.</p>
+<p>Without the diff, you would probably have skimmed the page, seen the same headings in the same order, and published it. With the diff, the whole check took ten seconds and you caught the only two lines that mattered. That is the pattern to remember: a high similarity score does not mean a safe edit. It means the changes are few, which makes each one worth reading closely.</p>
+
+<h2>Common mistakes to avoid</h2>
+<ul>
+<li>Comparing a draft against itself. If the summary says 100 percent similar, check you actually pasted two different versions before you celebrate.</li>
+<li>Pasting one giant paragraph per box. A single changed word flags the whole block. Split the text into lines first so the diff can point at the right place.</li>
+<li>Trusting the similarity percentage on its own. One changed price in a long page still scores above 95 percent. Read the red and green lines.</li>
+<li>Forgetting that moved text looks like a deletion plus an addition. If a paragraph was relocated, the diff shows it leaving one spot and arriving in another. Nothing was lost.</li>
+<li>Leaving "ignore extra spaces" off after text has passed through email or a word processor. Invisible spacing changes can flag half the document and bury the real edits.</li>
+</ul>
+
+<h2>Frequently asked questions</h2>
+<details><summary>Is my text uploaded to a server?</summary><p>No. The comparison runs entirely in your browser. Nothing you paste is sent to RankForge or stored anywhere, which makes the tool safe for client drafts, unpublished prices and other text you would not put in an email.</p></details>
+<details><summary>How does the checker decide what changed?</summary><p>It splits both texts into lines and finds the longest sequence of lines that appears in both, in the same order. Lines outside that shared sequence are reported as added or removed. This is the same basic idea behind the diff tools programmers use, applied to plain text.</p></details>
+<details><summary>Why does one edited sentence show as two lines?</summary><p>Because the old sentence and the new sentence are different lines. The checker shows the old one in red and the new one in green, one after the other, so you can read both and judge the change. A line that was purely added or purely deleted shows on its own.</p></details>
+<details><summary>What does the similarity percentage mean?</summary><p>It compares the number of unchanged lines with the total lines in both versions. Two identical texts score 100 percent. A score in the nineties usually means a light edit, and anything under 70 percent means heavy rewriting. Treat it as a rough guide, then read the highlighted lines.</p></details>
+<details><summary>Can I compare very long documents?</summary><p>Yes, up to a point. The checker handles thousands of lines comfortably, and it trims the identical start and end of both texts before comparing, which speeds things up a lot. If both versions are enormous and different almost everywhere, it will ask you to compare in sections instead of freezing your tab.</p></details>
+<details><summary>Can I compare code, lists or CSV data?</summary><p>Yes. Anything made of lines works: a price list, a set of URLs, email addresses, product names, or a block of HTML. Paste one item per line and the added and removed items stand out immediately.</p></details>
+<h2>Read the guide</h2>
+<p><a href="../blog/how-to-compare-two-versions-of-a-page">How to Compare Two Versions of a Page Without Missing an Edit</a></p>
+
+<h2>Related tools</h2>
+<ul>
+<li><a href="word-counter">Word &amp; Character Counter</a></li>
+<li><a href="readability-score-checker">Readability Score Checker</a></li>
+<li><a href="keyword-density-checker">Keyword Density Checker</a></li>
+</ul>
+<h2>More free tools</h2>
+<p><a href="word-counter">Word Counter</a> · <a href="text-case-converter">Text Case Converter</a> · <a href="heading-structure-checker">Heading Structure Checker</a></p>
+</div><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is my text uploaded to a server?","acceptedAnswer":{"@type":"Answer","text":"No. The comparison runs entirely in your browser. Nothing you paste is sent to RankForge or stored anywhere, which makes the tool safe for client drafts, unpublished prices and other text you would not put in an email."}},{"@type":"Question","name":"How does the checker decide what changed?","acceptedAnswer":{"@type":"Answer","text":"It splits both texts into lines and finds the longest sequence of lines that appears in both, in the same order. Lines outside that shared sequence are reported as added or removed. This is the same basic idea behind the diff tools programmers use, applied to plain text."}},{"@type":"Question","name":"Why does one edited sentence show as two lines?","acceptedAnswer":{"@type":"Answer","text":"Because the old sentence and the new sentence are different lines. The checker shows the old one in red and the new one in green, one after the other, so you can read both and judge the change. A line that was purely added or purely deleted shows on its own."}},{"@type":"Question","name":"What does the similarity percentage mean?","acceptedAnswer":{"@type":"Answer","text":"It compares the number of unchanged lines with the total lines in both versions. Two identical texts score 100 percent. A score in the nineties usually means a light edit, and anything under 70 percent means heavy rewriting. Treat it as a rough guide, then read the highlighted lines."}},{"@type":"Question","name":"Can I compare very long documents?","acceptedAnswer":{"@type":"Answer","text":"Yes, up to a point. The checker handles thousands of lines comfortably, and it trims the identical start and end of both texts before comparing, which speeds things up a lot. If both versions are enormous and different almost everywhere, it will ask you to compare in sections instead of freezing your tab."}},{"@type":"Question","name":"Can I compare code, lists or CSV data?","acceptedAnswer":{"@type":"Answer","text":"Yes. Anything made of lines works: a price list, a set of URLs, email addresses, product names, or a block of HTML. Paste one item per line and the added and removed items stand out immediately."}}]}</script></div></div></main><footer><div class="c"><a href="../" class="logo"><span class="lm"><img src="/images/logo.svg" alt="RankForge logo"></span>RankForge</a><p style="margin-bottom:12px">Free SEO tools and guides.</p><a href="/tools">All free SEO tools</a><a href="../blog">Blog</a><a href="../about">About</a><a href="../contact">Contact</a><a href="../privacy">Privacy Policy</a><a href="../terms">Terms</a><a href="../disclaimer">Disclaimer</a><p style="margin-top:16px;font-size:13px">© 2026 RankForge. All rights reserved. Contact: <a href="mailto:hello@rankforgetool.com">hello@rankforgetool.com</a></p><p style="margin-top:16px;font-size:13px;line-height:1.9">Popular tools: <a href="/tools/image-converter">image converter</a> · <a href="/tools/pdf-to-jpg">PDF to JPG converter</a> · <a href="/tools/image-compressor">image compressor</a> · <a href="/tools/meta-tag-generator">title &amp; meta description checker</a> · <a href="/tools/readability-score-checker">readability checker</a> · <a href="/tools/schema-markup-generator">schema markup generator</a></p></div></footer><script src="../app.js"></script><script>var $=function(i){return document.getElementById(i)};
+function splitLines(text){
+ text=String(text==null?'':text).replace(/\r\n?/g,'\n');
+ if(text==='')return [];
+ var lines=text.split('\n');
+ if(lines.length&&lines[lines.length-1]==='')lines.pop();
+ return lines;
+}
+function normLine(line,opts){
+ var s=String(line);
+ if(opts&&opts.ignoreSpace)s=s.replace(/\s+/g,' ').trim();
+ if(opts&&opts.ignoreCase)s=s.toLowerCase();
+ return s;
+}
+function diffLines(a,b,opts){
+ var na=a.map(function(l){return normLine(l,opts)});
+ var nb=b.map(function(l){return normLine(l,opts)});
+ var start=0;
+ while(start<a.length&&start<b.length&&na[start]===nb[start])start++;
+ var endA=a.length,endB=b.length;
+ while(endA>start&&endB>start&&na[endA-1]===nb[endB-1]){endA--;endB--}
+ var midA=a.slice(start,endA),midB=b.slice(start,endB);
+ var n=midA.length,m=midB.length;
+ if((n+1)*(m+1)>4000000)return {error:'These two versions are very large and different in too many places to compare at once. Compare them section by section instead.'};
+ var dp=new Uint32Array((n+1)*(m+1));
+ for(var i=n-1;i>=0;i--){
+  for(var j=m-1;j>=0;j--){
+   dp[i*(m+1)+j]=(na[start+i]===nb[start+j])?dp[(i+1)*(m+1)+j+1]+1:Math.max(dp[(i+1)*(m+1)+j],dp[i*(m+1)+j+1]);
+  }
+ }
+ var ops=[];
+ for(var k=0;k<start;k++)ops.push({type:'same',text:a[k]});
+ var x=0,y=0;
+ while(x<n&&y<m){
+  if(na[start+x]===nb[start+y]){ops.push({type:'same',text:a[start+x]});x++;y++}
+  else if(dp[(x+1)*(m+1)+y]>=dp[x*(m+1)+y+1]){ops.push({type:'del',text:midA[x]});x++}
+  else{ops.push({type:'add',text:midB[y]});y++}
+ }
+ while(x<n){ops.push({type:'del',text:midA[x]});x++}
+ while(y<m){ops.push({type:'add',text:midB[y]});y++}
+ for(var t=endA;t<a.length;t++)ops.push({type:'same',text:a[t]});
+ return {ops:ops};
+}
+function diffStats(ops,aCount,bCount){
+ var add=0,del=0,same=0;
+ ops.forEach(function(o){if(o.type==='add')add++;else if(o.type==='del')del++;else same++});
+ var total=aCount+bCount;
+ var similarity=total===0?100:Math.round((same*2/total)*100);
+ return {add:add,del:del,same:same,similarity:similarity};
+}
+var lastDiffText='';
+function compare(){
+ var a=splitLines($('tdold').value),b=splitLines($('tdnew').value);
+ var out=$('tdout');
+ if(a.length===0&&b.length===0){
+  $('tdstats').textContent='Both boxes are empty. Paste the original on the left and the new version on the right, then compare.';
+  out.style.display='none';$('tdcopy').disabled=true;lastDiffText='';return;
+ }
+ var opts={ignoreCase:$('tdcase').checked,ignoreSpace:$('tdspace').checked};
+ var result=diffLines(a,b,opts);
+ if(result.error){
+  $('tdstats').textContent=result.error;
+  out.style.display='none';$('tdcopy').disabled=true;lastDiffText='';return;
+ }
+ var stats=diffStats(result.ops,a.length,b.length);
+ var only=$('tdonly').checked;
+ out.innerHTML='';
+ var shown=0;
+ lastDiffText=result.ops.map(function(o){
+  return (o.type==='add'?'+ ':o.type==='del'?'- ':'  ')+o.text;
+ }).join('\n');
+ result.ops.forEach(function(o){
+  if(only&&o.type==='same')return;
+  shown++;
+  var row=document.createElement('div');
+  row.className='tdline '+(o.type==='add'?'tdadd':o.type==='del'?'tddel':'tdsame');
+  var sign=document.createElement('span');sign.className='sign';
+  sign.textContent=o.type==='add'?'+':o.type==='del'?'-':' ';
+  var body=document.createElement('span');
+  body.textContent=o.text===''?' ':o.text;
+  row.appendChild(sign);row.appendChild(body);out.appendChild(row);
+ });
+ out.style.display='block';
+ $('tdcopy').disabled=false;
+ if(stats.add===0&&stats.del===0){
+  $('tdstats').textContent='No differences found. The two versions match line for line ('+stats.same+' lines, 100% similar). If you expected changes, check you pasted two different versions.';
+ }else{
+  $('tdstats').textContent=stats.add+' line'+(stats.add===1?'':'s')+' added, '+stats.del+' line'+(stats.del===1?'':'s')+' removed, '+stats.same+' unchanged. Similarity: '+stats.similarity+'%.'+(only&&shown===0?' No changed lines to show.':'');
+ }
+}
+$('tdgo').addEventListener('click',compare);
+['tdcase','tdspace','tdonly'].forEach(function(id){
+ $(id).addEventListener('change',function(){
+  if($('tdold').value||$('tdnew').value)compare();
+ });
+});
+$('tdsample').addEventListener('click',function(){
+ $('tdold').value='Trail Shoes - $89\nFree delivery on orders over $50\nReturns within 30 days\nSizes 40 to 46 in stock\nWaterproof upper for wet trails';
+ $('tdnew').value='Trail Shoes - $89\nFree delivery on orders over $75\nReturns within 14 days\nSizes 40 to 46 in stock\nWaterproof upper for wet trails\nNow with a two-year warranty';
+ compare();
+});
+$('tdswap').addEventListener('click',function(){
+ var tmp=$('tdold').value;$('tdold').value=$('tdnew').value;$('tdnew').value=tmp;
+ if(tmp||$('tdold').value)compare();
+});
+$('tdclear').addEventListener('click',function(){
+ $('tdold').value='';$('tdnew').value='';$('tdout').style.display='none';$('tdout').innerHTML='';
+ $('tdcopy').disabled=true;lastDiffText='';
+ $('tdstats').textContent='Paste two versions above, then press "Compare texts". Green lines were added, red lines were removed, grey lines did not change.';
+});
+$('tdcopy').addEventListener('click',function(){
+ if(!lastDiffText)return;
+ function done(){$('tdstats').textContent='Diff copied. Lines starting with + were added, lines starting with - were removed.'}
+ if(navigator.clipboard&&navigator.clipboard.writeText){
+  navigator.clipboard.writeText(lastDiffText).then(done,function(){$('tdstats').textContent='Copying was blocked by your browser. Select the result text and copy it manually.'});
+ }else{
+  var ta=document.createElement('textarea');ta.value=lastDiffText;document.body.appendChild(ta);
+  ta.select();try{document.execCommand('copy');done()}catch(e){$('tdstats').textContent='Copying was blocked by your browser. Select the result text and copy it manually.'}
+  document.body.removeChild(ta);
+ }
+});
+</script></body></html>
